@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" class="active" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PURE HTML MARQUEE -->
+    <div class="biodata-marquee-wrap pop-up-item pop-delay-1" aria-label="Marquee">
+        <marquee class="biodata-marquee" id="marqueeText">MAK &amp; ABAH &bull; ALONG &bull; ANGAH &bull; NAUFAL &bull; NAQIB &bull; ARWAH HAMZI (AL-FATIHAH) &bull; MY WORLD HERE AND IN THE HEREAFTER</marquee>
+    </div>
+
+    <!-- FAMILY MAIN STAGE -->
+    <main class="biodata-stage">
+
+        <!-- TOP ARCH FAMILY SHOWCASE CARD -->
+        <section class="biodata-hero-grid" aria-label="My Family Showcase">
+
+            <article class="biodata-main-card pop-up-item pop-delay-2" style="grid-column: 1 / -1;">
+                <div class="biodata-main-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="familyEyebrow">Home &amp; Heart</p>
+                    <h2 class="biodata-heading" id="familyHeading">My Family</h2>
+                    <div class="welcome-divider"></div>
+
+                    <blockquote class="biodata-lead" id="familyQuote" style="border-left: 3px solid var(--gold-antique); padding-left: 14px; font-style: italic; margin: 0 auto 24px; max-width: 760px;">
+                        My family keeps me grounded. Making their day easier makes mine better.
+                    </blockquote>
+
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; text-align: center;">
+
+                        <!-- PARENTS / MAK & ABAH (SATU FRAME BERDUA) -->
+                        <div style="background: rgba(255, 253, 249, 0.92); color: var(--text-dark); border-radius: 14px; padding: 18px 16px; border: 1px solid rgba(196, 154, 82, 0.45);">
+                            <div style="width: 155px; height: 165px; margin: 0 auto 12px; border-radius: 78px 78px 14px 14px; overflow: hidden; border: 2px solid var(--gold-antique);">
+                                <img src="images/mak-abah.jpg" alt="Mak and Abah" style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <h3 style="margin: 0 0 4px; color: var(--burgundy-main);" id="parentsName">Mak &amp; Abah</h3>
+                            <p style="margin: 0 0 10px; font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted);" id="parentsRole">MOTHER &amp; FATHER</p>
+                            <p style="margin: 0; font-size: 0.95rem; line-height: 1.55;" id="parentsDesc">
+                                Always caring, steady, supportive, and the heart of our home. I love my family so much—they are my world in this life and the hereafter, my source of strength when I am not okay, and my shelter whenever I share my worries.
+                            </p>
+                        </div>
+
+                        <!-- SIBLINGS: ALONG, ANGAH, NAUFAL, NAQIB & HAMZI -->
+                        <div style="background: rgba(255, 253, 249, 0.92); color: var(--text-dark); border-radius: 14px; padding: 18px 16px; border: 1px solid rgba(196, 154, 82, 0.45);">
+                            <div style="width: 155px; height: 165px; margin: 0 auto 12px; border-radius: 78px 78px 14px 14px; overflow: hidden; border: 2px solid var(--gold-antique);">
+                                <img src="images/siblings.jpg" alt="Along, Angah, Naufal, Naqib and Hamzi" style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <h3 style="margin: 0 0 4px; color: var(--burgundy-main);" id="siblingsName">Along, Angah, Acik (me), Naufal & Naqib</h3>
+                            <p style="margin: 0 0 10px; font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted);" id="siblingsRole">SIBLINGS</p>
+                            <p style="margin: 0; font-size: 0.95rem; line-height: 1.55;" id="siblingsDesc">
+                                My everyday companions for shared laughs, stories, and family moments—including our beloved little brother Hamzi, forever remembered in our hearts and prayers.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- SPECIAL MEMORIAL FRAME FOR ARWAH HAMZI -->
+                    <div style="margin-top: 24px; padding: 20px 18px; background: rgba(255, 253, 249, 0.94); color: var(--text-dark); border-radius: 14px; border: 1.5px solid var(--gold-antique); max-width: 540px; margin-left: auto; margin-right: auto; text-align: center;">
+                        <p style="margin: 0 0 10px; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--burgundy-main); font-weight: 600;" id="hamziLabel">
+                            IN LOVING MEMORY
+                        </p>
+                        <div style="width: 145px; height: 160px; margin: 0 auto 12px; border-radius: 75px 75px 14px 14px; overflow: hidden; border: 2px solid var(--burgundy-main);">
+                            <img src="images/hamzi.jpg" alt="Arwah Hamzi" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 style="margin: 0 0 4px; color: var(--burgundy-main);" id="hamziTitle">Arwah Hamzi</h3>
+                        <p style="margin: 0 0 6px; font-weight: 600; font-size: 1rem; color: var(--text-dark);" id="hamziAlFatihah">(Al-Fatihah)</p>
+                        <p style="margin: 0; font-size: 0.93rem; line-height: 1.55; color: var(--text-muted);" id="hamziNote">
+                            Returned to the Rahmah as a baby after just 2 days. Short was his time with us, yet his memory remains close to our hearts.
+                        </p>
+                    </div>
+
+                </div>
+            </article>
+
+        </section>
+
+        <!-- THINGS WE LOVE DOING TOGETHER + FAMILY BOND & CALLINGS -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" aria-label="Things We Love Doing Together">
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="togetherTitle">Things We Love Doing Together</h3>
+                <ul class="hobby-bullet-list">
+                    <li id="togetherLi1">Having meals together at home</li>
+                    <li id="togetherLi2">Celebrating Hari Raya and special family occasions</li>
+                    <li id="togetherLi3">Going on casual outings and relaxing together</li>
+                    <li id="togetherLi4">Going on family trips, spending lots of quality time together, taking photos together, and creating new memories</li>
+                </ul>
+            </article>
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="bondTitle">Our Calling &amp; Comfort</h3>
+                <p style="margin: 0 0 10px; line-height: 1.6;" id="bondPara">
+                    At home, I call my mother <strong>Mak</strong>, my father <strong>Abah</strong>, and my siblings <strong>Along</strong>, <strong>Angah</strong>, <strong>Naufal</strong>, <strong>Naqib</strong>, and <strong>Hamzi</strong>. Chemical formula of family bond home</sub> = care + trust.
+                </p>
+                <pre style="margin: 0; padding: 10px 12px; background: rgba(44, 37, 32, 0.08); border-radius: 8px; font-size: 0.82rem; overflow-x: auto;" id="familyPre">Mak &amp; Abah  -&gt; Dunia &amp; Akhirat
+Along, Angah, Naufal &amp; Naqib -&gt; Shared Laughter &amp; Trips
+Arwah Hamzi (2 days as baby) -&gt; (Al-Fatihah)</pre>
+            </article>
+
+        </section>
+
+        <!-- FLOATING 3D STARS + LOWER REFLECTION CARDS -->
+        <div class="biodata-mid-section">
+
+            <div class="photo-bg-stars" aria-hidden="true">
+                <div class="star-3d-wrap star-pos-1">
+                    <div class="star-3d star-gold star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-2">
+                    <div class="star-3d star-burgundy star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-7">
+                    <div class="star-3d star-olive star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-8">
+                    <div class="star-3d star-gold star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="biodata-lower-grid">
+
+                <!-- LEFT CARD: MY SHELTER & STRENGTH -->
+                <section class="spotify-stationery-card pop-up-item pop-delay-3" aria-label="Shelter and Strength">
+                    <p class="ambient-music-label" id="leftCardKicker">DUNIA &amp; AKHIRAT &bull; MY SHELTER</p>
+                    <h3 class="biodata-sub-script" id="leftCardHeading">Where I Lean In</h3>
+                    <p class="biodata-small-note" id="leftCardNote">
+                        They are my strength when I am not okay and the safe place where I pour out every worry in life.
+                    </p>
+                    <ul class="biodata-custom-list" style="color: var(--text-dark);">
+                        <li id="leftLi1" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong>Strength on Hard Days:</strong> Lifting my spirit whenever I am not doing okay.</li>
+                        <li id="leftLi2" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong>Safe Shelter:</strong> Always ready to listen to my worries and complaints in life.</li>
+                    </ul>
+                </section>
+
+                <!-- RIGHT CARD: NEW MEMORIES ON TRIPS -->
+                <section class="values-stationery-card pop-up-item pop-delay-4" aria-label="Family Trips and Memories">
+                    <div class="olive-inner-border">
+                        <p class="card-kicker" id="rightCardKicker">TRIPS &bull; PHOTOS &bull; MEMORIES</p>
+                        <h3 class="biodata-sub-script" id="rightCardHeading" style="color: #fffdf9;">Holiday Moments</h3>
+                        <ul class="biodata-custom-list">
+                            <li id="rightLi1"><strong>Quality Time:</strong> Going on trips together and spending lots of time side by side.</li>
+                            <li id="rightLi2"><strong>Captured Frames:</strong> Taking photos together and building brand-new memories.</li>
+                        </ul>
+                        <p class="biodata-closing-quote" id="closingQuote">"My family keeps me grounded. Making their day easier makes mine better."</p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- PAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nFamily = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                marquee: 'MAK & ABAH • ALONG • ANGAH • NAUFAL • NAQIB • ARWAH HAMZI (AL-FATIHAH) • MY WORLD HERE AND IN THE HEREAFTER',
+                familyEyebrow: 'Home & Heart',
+                familyHeading: 'My Family',
+                familyQuote: 'My family keeps me grounded. Making their day easier makes mine better.',
+                parentsName: 'Mak & Abah',
+                parentsRole: 'MOTHER & FATHER',
+                parentsDesc: 'Always caring, steady, supportive, and the heart of our home. I love my family so much—they are my world in this life and the hereafter, my source of strength when I am not okay, and my shelter whenever I share my worries.',
+                siblingsName: 'Along, Angah, Naufal, Naqib & Hamzi',
+                siblingsRole: 'SIBLINGS',
+                siblingsDesc: 'My everyday companions for shared laughs, stories, and family moments—including our beloved little brother Hamzi, forever remembered in our hearts and prayers.',
+                hamziLabel: 'IN LOVING MEMORY',
+                hamziTitle: 'Arwah Hamzi',
+                hamziAlFatihah: '(Al-Fatihah)',
+                hamziNote: 'Returned to the Rahmah as a baby after just 2 days. Short was his time with us, yet his memory remains close to our hearts.',
+                togetherTitle: 'Things We Love Doing Together',
+                togetherLi1: 'Having meals together at home',
+                togetherLi2: 'Celebrating Hari Raya and special family occasions',
+                togetherLi3: 'Going on casual outings and relaxing together',
+                togetherLi4: 'Going on family trips, spending lots of quality time together, taking photos together, and creating new memories',
+                bondTitle: 'Our Calling & Comfort',
+                bondParaHtml: 'At home, I call my mother <strong>Mak</strong>, my father <strong>Abah</strong>, and my siblings <strong>Along</strong>, <strong>Angah</strong>, <strong>Naufal</strong>, <strong>Naqib</strong>, and <strong>Hamzi</strong>. Chemical formula of family bond<sub>home</sub> = care + trust.',
+                familyPre: 'Mak & Abah  -> Dunia & Akhirat\nAlong, Angah, Naufal & Naqib -> Shared Laughter & Trips\nArwah Hamzi (2 days as baby) -> (Al-Fatihah)',
+                leftCardKicker: 'DUNIA & AKHIRAT • MY SHELTER',
+                leftCardHeading: 'Where I Lean In',
+                leftCardNote: 'They are my strength when I am not okay and the safe place where I pour out every worry in life.',
+                leftLi1Html: '<strong>Strength on Hard Days:</strong> Lifting my spirit whenever I am not doing okay.',
+                leftLi2Html: '<strong>Safe Shelter:</strong> Always ready to listen to my worries and complaints in life.',
+                rightCardKicker: 'TRIPS • PHOTOS • MEMORIES',
+                rightCardHeading: 'Holiday Moments',
+                rightLi1Html: '<strong>Quality Time:</strong> Going on trips together and spending lots of time side by side.',
+                rightLi2Html: '<strong>Captured Frames:</strong> Taking photos together and building brand-new memories.',
+                closingQuote: '"My family keeps me grounded. Making their day easier makes mine better."',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                marquee: 'MAK & ABAH • ALONG • ANGAH • NAUFAL • NAQIB • ARWAH HAMZI (AL-FATIHAH) • DUNIA AKHIRAT SAYA',
+                familyEyebrow: 'Rumah & Hati',
+                familyHeading: 'Keluarga Saya',
+                familyQuote: 'My family keeps me grounded. Making their day easier makes mine better.',
+                parentsName: 'Mak & Abah',
+                parentsRole: 'IBU & AYAH',
+                parentsDesc: 'Sentiasa penyayang, tenang, menyokong, dan menjadi nadi keluarga. Saya sayang sangat dekat family saya—mereka lah dunia akhirat saya, sumber kekuatan saya bila saya sedang dalam keadaan tidak baik-baik saja, serta tempat saya berteduh dan mengadu segala keluh kesah dalam hidup.',
+                siblingsName: 'Along, Angah, Naufal, Naqib & Hamzi',
+                siblingsRole: 'ADIK-BERADIK',
+                siblingsDesc: 'Teman harian untuk berkongsi tawa, cerita, dan momen keluarga—termasuk adik kesayangan kami Hamzi yang sentiasa dalam ingatan dan doa.',
+                hamziLabel: 'DALAM INGATAN & DOA',
+                hamziTitle: 'Arwah Hamzi',
+                hamziAlFatihah: '(Al-Fatihah)',
+                hamziNote: 'Kembali ke rahmatullah sewaktu bayi setelah hanya 2 hari. Walaupun singkat masanya bersama kami, kenangannya tetap utuh di hati.',
+                togetherTitle: 'Things We Love Doing Together',
+                togetherLi1: 'Having meals together at home',
+                togetherLi2: 'Celebrating Hari Raya and special family occasions',
+                togetherLi3: 'Going on casual outings and relaxing together',
+                togetherLi4: 'Pergi bercuti bersama keluarga, meluangkan banyak masa bersama, tangkap gambar bersama, dan menciptakan kenangan baru bersama',
+                bondTitle: 'Panggilan & Tempat Berteduh',
+                bondParaHtml: 'Di rumah, saya memanggil ibu sebagai <strong>Mak</strong>, ayah sebagai <strong>Abah</strong>, serta adik-beradik <strong>Along</strong>, <strong>Angah</strong>, <strong>Naufal</strong>, <strong>Naqib</strong>, dan <strong>Hamzi</strong>. Rumus ikatan keluarga rumah</sub> = kasih + percaya.',
+                familyPre: 'Mak & Abah  -> Dunia & Akhirat\nAlong, Angah, Naufal & Naqib -> Tawa Bersama & Bercuti\nArwah Hamzi (bayi 2 hari) -> (Al-Fatihah)',
+                leftCardKicker: 'DUNIA AKHIRAT • TEMPAT BERTEDUH',
+                leftCardHeading: 'Tempat Saya Mengadu',
+                leftCardNote: 'Mereka sumber kekuatan bila keadaan tidak baik-baik saja dan tempat mengadu segala keluh kesah hidup.',
+                leftLi1Html: '<strong>Kekuatan Saat Tidak Baik-Baik Saja:</strong> Menguatkan semangat saya ketika sedang diuji atau tertekan.',
+                leftLi2Html: '<strong>Tempat Berteduh &amp; Mengadu:</strong> Tempat meluahkan segala keluh kesah yang saya hadapi dalam hidup.',
+                rightCardKicker: 'PERCUTIAN • FOTO • KENANGAN BARU',
+                rightCardHeading: 'Momen Bercuti Bersama',
+                rightLi1Html: '<strong>Banyak Masa Bersama:</strong> Pergi bercuti bersama keluarga dan meluangkan banyak masa bersama.',
+                rightLi2Html: '<strong>Kenangan Baharu:</strong> Tangkap gambar bersama dan menciptakan kenangan baru bersama.',
+                closingQuote: '"My family keeps me grounded. Making their day easier makes mine better."',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nFamily[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nFamily[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('marqueeText').textContent = d.marquee;
+            document.getElementById('familyEyebrow').textContent = d.familyEyebrow;
+            document.getElementById('familyHeading').textContent = d.familyHeading;
+            document.getElementById('familyQuote').textContent = d.familyQuote;
+
+            document.getElementById('parentsName').textContent = d.parentsName;
+            document.getElementById('parentsRole').textContent = d.parentsRole;
+            document.getElementById('parentsDesc').textContent = d.parentsDesc;
+
+            document.getElementById('siblingsName').textContent = d.siblingsName;
+            document.getElementById('siblingsRole').textContent = d.siblingsRole;
+            document.getElementById('siblingsDesc').textContent = d.siblingsDesc;
+
+            document.getElementById('hamziLabel').textContent = d.hamziLabel;
+            document.getElementById('hamziTitle').textContent = d.hamziTitle;
+            document.getElementById('hamziAlFatihah').textContent = d.hamziAlFatihah;
+            document.getElementById('hamziNote').textContent = d.hamziNote;
+
+            document.getElementById('togetherTitle').textContent = d.togetherTitle;
+            document.getElementById('togetherLi1').textContent = d.togetherLi1;
+            document.getElementById('togetherLi2').textContent = d.togetherLi2;
+            document.getElementById('togetherLi3').textContent = d.togetherLi3;
+            document.getElementById('togetherLi4').textContent = d.togetherLi4;
+
+            document.getElementById('bondTitle').textContent = d.bondTitle;
+            document.getElementById('bondPara').innerHTML = d.bondParaHtml;
+            document.getElementById('familyPre').textContent = d.familyPre;
+
+            document.getElementById('leftCardKicker').textContent = d.leftCardKicker;
+            document.getElementById('leftCardHeading').textContent = d.leftCardHeading;
+            document.getElementById('leftCardNote').textContent = d.leftCardNote;
+            document.getElementById('leftLi1').innerHTML = d.leftLi1Html;
+            document.getElementById('leftLi2').innerHTML = d.leftLi2Html;
+
+            document.getElementById('rightCardKicker').textContent = d.rightCardKicker;
+            document.getElementById('rightCardHeading').textContent = d.rightCardHeading;
+            document.getElementById('rightLi1').innerHTML = d.rightLi1Html;
+            document.getElementById('rightLi2').innerHTML = d.rightLi2Html;
+            document.getElementById('closingQuote').textContent = d.closingQuote;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nFamily[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nFamily[currentLang];
+            const topBtn = document.getElementById('topAudioBtn');
+            if (isPlaying) {
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const d = i18nFamily[currentLang];
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            if (audio) {
+                audio.addEventListener('play', () => syncMusicUI(true));
+                audio.addEventListener('pause', () => syncMusicUI(false));
+            }
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nFamily[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>

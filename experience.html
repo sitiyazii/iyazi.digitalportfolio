@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" class="active" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PURE HTML MARQUEE -->
+    <div class="biodata-marquee-wrap pop-up-item pop-delay-1" aria-label="Marquee">
+        <marquee class="biodata-marquee" id="marqueeText">INDUSTRIAL TRAINEE AT MANIPAL MUCM MELAKA &bull; PART-TIME CHILDCARE ASSISTANT AT TASKA CAHAYA MAHHER GEMILANG &bull; HANDS-ON GROWTH</marquee>
+    </div>
+
+    <!-- EXPERIENCE MAIN STAGE -->
+    <main class="biodata-stage">
+
+        <!-- HERO GRID: EXPERIENCE PHOTO + OVERVIEW CARD -->
+        <section class="biodata-hero-grid" aria-label="Experience Overview">
+
+            <figure class="biodata-portrait-card pop-up-item pop-delay-2">
+                <img src="images/intern.jpg" alt="Siti Iyazi Experience Snapshot">
+                <figcaption class="biodata-portrait-caption" id="portraitCaption">Work &amp; Internship Chapters &bull; Melaka</figcaption>
+            </figure>
+
+            <article class="biodata-main-card pop-up-item pop-delay-2">
+                <div class="biodata-main-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="expEyebrow">Practical Chapters &amp; Service</p>
+                    <h2 class="biodata-heading" id="expHeading">My Experience</h2>
+                    <div class="welcome-divider"></div>
+
+                    <p class="biodata-lead" id="expLead">
+                        Every role has shaped how I communicate, organize responsibilities, and care for people—from nurturing young toddlers after SPM at Taska Cahaya Mahher Gemilang to supporting clinical operations as an Industrial Trainee at MANIPAL MUCM in Melaka.
+                    </p>
+
+                    <div class="biodata-quick-links">
+                        <a href="#work-table-section" class="welcome-btn-primary" id="btnViewTable">View Experience Log</a>
+                        <a href="#taska-map-section" class="welcome-btn-secondary" id="btnViewMap">Taska Location Map</a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- EXPERIENCE TABLE (ROWSPAN & COLSPAN) -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" id="work-table-section" aria-label="Experience Summary Table" style="grid-template-columns: 1fr;">
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="tableTitle">Work &amp; Internship Chronicle</h3>
+
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px; text-align: left;">
+                        <thead>
+                            <tr>
+                                <th colspan="4" style="padding: 12px; background-color: var(--burgundy-main); color: #fffdf9; text-align: center; letter-spacing: 1px;" id="tableBanner">
+                                    EXPERIENCE &amp; INDUSTRIAL TRAINING RECORD (MELAKA)
+                                </th>
+                            </tr>
+                            <tr style="background-color: rgba(196, 154, 82, 0.25);">
+                                <th style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="thOrg">Organization</th>
+                                <th style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="thRole">Role / Position</th>
+                                <th style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="thDuration">Duration</th>
+                                <th style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="thScope">Key Responsibilities &amp; Highlights</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="2" style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3); font-weight: 600;">
+                                    MANIPAL MUCM, Melaka<br>
+                                    <small style="font-weight: 400; color: var(--text-muted);">(Dental Department)</small>
+                                </td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdManipalRole1">Industrial Trainee</td>
+                                <td rowspan="2" style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdManipalDur">2 Months<br>(Diploma Internship)</td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdManipalScope1">Assisted daily administrative and clinical support workflows within the dental department.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdManipalRole2">Department Support &amp; Coordination</td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdManipalScope2">Collaborated with staff and international students, strengthening cross-cultural communication and teamwork.</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3); font-weight: 600;">
+                                    Taska Cahaya Mahher Gemilang<br>
+                                    <small style="font-weight: 400; color: var(--text-muted);">No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka</small>
+                                </td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdTaskaRole">Part-Time Childcare Assistant</td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdTaskaDur">5 Months<br>(Post-SPM)</td>
+                                <td style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3);" id="tdTaskaScope">Cared for young children aged 1 to 4 years old, guiding daily routines, playful learning, and safety.</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4" style="padding: 10px; border: 1px solid rgba(94, 84, 75, 0.3); background-color: rgba(89, 17, 26, 0.08); text-align: center; font-style: italic;" id="tableFooterNote">
+                                    Both experiences built patience, adaptability, and structured record-keeping habits.
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <!-- IMAGE MAP SECTION: TASKA CAHAYA MAHHER GEMILANG -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" id="taska-map-section" aria-label="Taska Cahaya Mahher Gemilang Image Map" style="grid-template-columns: 1fr;">
+            <article class="hobby-colour-card" style="text-align: center;">
+                <h3 class="extra-section-title" id="mapTitle">Interactive Location Image Map &bull; Taska Cahaya Mahher Gemilang</h3>
+                <p class="biodata-small-note" id="mapAddressText" style="max-width: 740px; margin: 0 auto 14px;">
+                    <strong>Address:</strong> No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.<br>
+                    <span id="mapHint">Click the left side of the map for Taska details, or the right side to open the location on Google Maps.</span>
+                </p>
+
+                <div style="display: inline-block; padding: 10px; background: var(--ivory-soft); border: 2px solid var(--gold-antique); border-radius: 12px; box-shadow: 0 10px 24px rgba(44, 37, 32, 0.14); max-width: 100%; overflow-x: auto;">
+                    <img src="images/taska.jpg"
+                         alt="Map of Taska Cahaya Mahher Gemilang, No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka"
+                         usemap="#taskaMap"
+                         width="500"
+                         height="300"
+                         style="display: block; border-radius: 8px; border: 1px solid var(--cream-dark);">
+
+                    <map name="taskaMap">
+                        <area shape="rect"
+                              coords="0,0,250,300"
+                              href="#taska-detail-card"
+                              alt="Taska Cahaya Mahher Gemilang - No. 65, Jalan KP 4, Taman Krubong Perdana"
+                              title="Taska Cahaya Mahher Gemilang Details">
+                        <area shape="rect"
+                              coords="251,0,500,300"
+                              href="https://www.google.com/maps/place/65,+Jalan+KP+4,+Taman+Krubong+Perdana,+75260+Melaka/@2.3274326,102.2389947,17z/data=!4m6!3m5!1s0x31d1fca78a0b84a7:0x9d3ea2812bc9318!8m2!3d2.3272683!4d102.2416631!16s%2Fg%2F11hj5pxnn1?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              alt="Google Maps - No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Melaka"
+                              title="Open Location on Google Maps">
+                    </map>
+                </div>
+
+                <p style="margin-top: 12px; font-size: 0.9rem;">
+                    <a href="https://www.google.com/maps/place/65,+Jalan+KP+4,+Taman+Krubong+Perdana,+75260+Melaka/@2.3274326,102.2389947,17z/data=!4m6!3m5!1s0x31d1fca78a0b84a7:0x9d3ea2812bc9318!8m2!3d2.3272683!4d102.2416631!16s%2Fg%2F11hj5pxnn1?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       id="gmapsLinkText"
+                       style="color: var(--burgundy-main); font-weight: 600; text-decoration: underline;">
+                        Open on Google Maps: No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Melaka
+                    </a>
+                </p>
+            </article>
+        </section>
+
+        <!-- FLOATING 3D STARS + LOWER DETAIL CARDS -->
+        <div class="biodata-mid-section">
+
+            <div class="photo-bg-stars" aria-hidden="true">
+                <div class="star-3d-wrap star-pos-1">
+                    <div class="star-3d star-gold star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-2">
+                    <div class="star-3d star-burgundy star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-7">
+                    <div class="star-3d star-olive star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-8">
+                    <div class="star-3d star-gold star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="biodata-lower-grid">
+
+                <!-- LEFT CARD: TASKA CAHAYA MAHHER GEMILANG -->
+                <section class="spotify-stationery-card pop-up-item pop-delay-3" id="taska-detail-card" aria-label="Taska Experience Details">
+                    <p class="ambient-music-label" id="leftCardKicker">POST-SPM &bull; 5 MONTHS</p>
+                    <h3 class="biodata-sub-script" id="leftCardHeading">Taska Cahaya Mahher Gemilang</h3>
+                    <p class="biodata-small-note" id="leftCardNote">
+                        No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.
+                    </p>
+                    <ul class="biodata-custom-list" style="color: var(--text-dark);">
+                        <li id="leftLi1" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong>Age Group (1–4 Years):</strong> Cared for toddlers with warmth, patience, and close supervision.</li>
+                        <li id="leftLi2" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong>Joyful Bonds:</strong> Shared playful moments, storytelling, and daily care routines.</li>
+                    </ul>
+                </section>
+
+                <!-- RIGHT CARD: MANIPAL MUCM INTERNSHIP -->
+                <section class="values-stationery-card pop-up-item pop-delay-4" aria-label="MANIPAL MUCM Internship Details">
+                    <div class="olive-inner-border">
+                        <p class="card-kicker" id="rightCardKicker">INDUSTRIAL TRAINEE &bull; 2 MONTHS</p>
+                        <h3 class="biodata-sub-script" id="rightCardHeading" style="color: #fffdf9;">MANIPAL MUCM Melaka</h3>
+                        <ul class="biodata-custom-list">
+                            <li id="rightLi1"><strong>Dental Department:</strong> Gained practical exposure to clinical workflows and records organization.</li>
+                            <li id="rightLi2"><strong>Supportive Team:</strong> Worked alongside friendly colleagues and international students.</li>
+                            <li id="rightLi3"><strong>Official Reference:</strong> <a href="https://www.manipal.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">MANIPAL MUCM Website</a></li>
+                        </ul>
+                        <p class="biodata-closing-quote" id="closingQuote">"Patience in care and precision in records go hand in hand."</p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- PAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nExperience = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                marquee: 'INDUSTRIAL TRAINEE AT MANIPAL MUCM MELAKA • PART-TIME CHILDCARE ASSISTANT AT TASKA CAHAYA MAHHER GEMILANG • HANDS-ON GROWTH',
+                portraitCap: 'Work & Internship Chapters • Melaka',
+                expEyebrow: 'Practical Chapters & Service',
+                expHeading: 'My Experience',
+                expLead: 'Every role has shaped how I communicate, organize responsibilities, and care for people—from nurturing young toddlers after SPM at Taska Cahaya Mahher Gemilang to supporting clinical operations as an Industrial Trainee at MANIPAL MUCM in Melaka.',
+                btnViewTable: 'View Experience Log',
+                btnViewMap: 'Taska Location Map',
+                tableTitle: 'Work & Internship Chronicle',
+                tableBanner: 'EXPERIENCE & INDUSTRIAL TRAINING RECORD (MELAKA)',
+                thOrg: 'Organization',
+                thRole: 'Role / Position',
+                thDuration: 'Duration',
+                thScope: 'Key Responsibilities & Highlights',
+                tdManipalRole1: 'Industrial Trainee',
+                tdManipalDur: '2 Months (Diploma Internship)',
+                tdManipalScope1: 'Assisted daily administrative and clinical support workflows within the dental department.',
+                tdManipalRole2: 'Department Support & Coordination',
+                tdManipalScope2: 'Collaborated with staff and international students, strengthening cross-cultural communication and teamwork.',
+                tdTaskaRole: 'Part-Time Childcare Assistant',
+                tdTaskaDur: '5 Months (Post-SPM)',
+                tdTaskaScope: 'Cared for young children aged 1 to 4 years old, guiding daily routines, playful learning, and safety.',
+                tableFooterNote: 'Both experiences built patience, adaptability, and structured record-keeping habits.',
+                mapTitle: 'Interactive Location Image Map • Taska Cahaya Mahher Gemilang',
+                mapAddressHtml: '<strong>Address:</strong> No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.<br><span>Click the left side of the map for Taska details, or the right side to open the location on Google Maps.</span>',
+                gmapsLinkText: 'Open on Google Maps: No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Melaka',
+                leftCardKicker: 'POST-SPM • 5 MONTHS',
+                leftCardHeading: 'Taska Cahaya Mahher Gemilang',
+                leftCardNote: 'No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.',
+                leftLi1Html: '<strong>Age Group (1–4 Years):</strong> Cared for toddlers with warmth, patience, and close supervision.',
+                leftLi2Html: '<strong>Joyful Bonds:</strong> Shared playful moments, storytelling, and daily care routines.',
+                rightCardKicker: 'INDUSTRIAL TRAINEE • 2 MONTHS',
+                rightCardHeading: 'MANIPAL MUCM Melaka',
+                rightLi1Html: '<strong>Dental Department:</strong> Gained practical exposure to clinical workflows and records organization.',
+                rightLi2Html: '<strong>Supportive Team:</strong> Worked alongside friendly colleagues and international students.',
+                rightLi3Html: '<strong>Official Reference:</strong> <a href="https://www.manipal.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">MANIPAL MUCM Website</a>',
+                closingQuote: '"Patience in care and precision in records go hand in hand."',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                marquee: 'PELATIH INDUSTRI DI MANIPAL MUCM MELAKA • PEMBANTU TASKA SEPARUH MASA DI TASKA CAHAYA MAHHER GEMILANG • PENGALAMAN BERMAKNA',
+                portraitCap: 'Babak Kerja & Latihan Industri • Melaka',
+                expEyebrow: 'Pengalaman Praktikal & Khidmat',
+                expHeading: 'Pengalaman Saya',
+                expLead: 'Setiap peranan membentuk cara saya berkomunikasi, mengurus tanggungjawab, dan menyantuni orang sekeliling—daripada menjaga kanak-kanak selepas SPM di Taska Cahaya Mahher Gemilang hingga menyokong operasi klinikal sebagai Pelatih Industri di MANIPAL MUCM, Melaka.',
+                btnViewTable: 'Lihat Rekod Pengalaman',
+                btnViewMap: 'Peta Lokasi Taska',
+                tableTitle: 'Kronologi Kerja & Latihan Industri',
+                tableBanner: 'REKOD PENGALAMAN & LATIHAN INDUSTRI (MELAKA)',
+                thOrg: 'Organisasi',
+                thRole: 'Jawatan / Peranan',
+                thDuration: 'Tempoh',
+                thScope: 'Tanggungjawab Utama & Pencapaian',
+                tdManipalRole1: 'Pelatih Industri (Industrial Trainee)',
+                tdManipalDur: '2 Bulan (Latihan Industri Diploma)',
+                tdManipalScope1: 'Membantu aliran kerja pentadbiran dan sokongan klinikal harian di jabatan pergigian.',
+                tdManipalRole2: 'Sokongan & Koordinasi Jabatan',
+                tdManipalScope2: 'Bekerjasama dengan staf dan pelajar antarabangsa, mengukuhkan kemahiran komunikasi dan kerja berpasukan.',
+                tdTaskaRole: 'Pembantu Taska Separuh Masa',
+                tdTaskaDur: '5 Bulan (Lepas SPM)',
+                tdTaskaScope: 'Menjaga kanak-kanak berusia 1 hingga 4 tahun, membimbing rutin harian, aktiviti bermain sambil belajar, dan keselamatan.',
+                tableFooterNote: 'Kedua-dua pengalaman ini memupuk kesabaran, kebolehan menyesuaikan diri, dan pengurusan rekod yang teratur.',
+                mapTitle: 'Peta Imej Interaktif • Taska Cahaya Mahher Gemilang',
+                mapAddressHtml: '<strong>Alamat:</strong> No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.<br><span>Klik bahagian kiri peta untuk butiran Taska, atau bahagian kanan untuk buka lokasi di Google Maps.</span>',
+                gmapsLinkText: 'Buka di Google Maps: No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Melaka',
+                leftCardKicker: 'LEPAS SPM • 5 BULAN',
+                leftCardHeading: 'Taska Cahaya Mahher Gemilang',
+                leftCardNote: 'No. 65, Jalan KP 4, Taman Krubong Perdana, 75260 Krubong, Melaka.',
+                leftLi1Html: '<strong>Kumpulan Umur (1–4 Tahun):</strong> Menjaga kanak-kanak kecil dengan penuh kasih sayang, sabar, dan pengawasan rapi.',
+                leftLi2Html: '<strong>Kenangan Ceria:</strong> Berkongsi detik bermain, bercerita, dan rutin penjagaan harian.',
+                rightCardKicker: 'PELATIH INDUSTRI • 2 BULAN',
+                rightCardHeading: 'MANIPAL MUCM Melaka',
+                rightLi1Html: '<strong>Jabatan Pergigian:</strong> Mendapat pendedahan praktikal terhadap aliran kerja klinikal dan penyusunan rekod.',
+                rightLi2Html: '<strong>Rakan Sekerja Mesra:</strong> Bekerja bersama staf yang ramah serta pelajar antarabangsa.',
+                rightLi3Html: '<strong>Rujukan Rasmi:</strong> <a href="https://www.manipal.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">Laman Web MANIPAL MUCM</a>',
+                closingQuote: '"Kesabaran dalam menyantuni dan ketelitian dalam rekod bergerak seiring."',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nExperience[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nExperience[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('marqueeText').textContent = d.marquee;
+            document.getElementById('portraitCaption').textContent = d.portraitCap;
+            document.getElementById('expEyebrow').textContent = d.expEyebrow;
+            document.getElementById('expHeading').textContent = d.expHeading;
+            document.getElementById('expLead').textContent = d.expLead;
+            document.getElementById('btnViewTable').textContent = d.btnViewTable;
+            document.getElementById('btnViewMap').textContent = d.btnViewMap;
+
+            document.getElementById('tableTitle').textContent = d.tableTitle;
+            document.getElementById('tableBanner').textContent = d.tableBanner;
+            document.getElementById('thOrg').textContent = d.thOrg;
+            document.getElementById('thRole').textContent = d.thRole;
+            document.getElementById('thDuration').textContent = d.thDuration;
+            document.getElementById('thScope').textContent = d.thScope;
+            document.getElementById('tdManipalRole1').textContent = d.tdManipalRole1;
+            document.getElementById('tdManipalDur').textContent = d.tdManipalDur;
+            document.getElementById('tdManipalScope1').textContent = d.tdManipalScope1;
+            document.getElementById('tdManipalRole2').textContent = d.tdManipalRole2;
+            document.getElementById('tdManipalScope2').textContent = d.tdManipalScope2;
+            document.getElementById('tdTaskaRole').textContent = d.tdTaskaRole;
+            document.getElementById('tdTaskaDur').textContent = d.tdTaskaDur;
+            document.getElementById('tdTaskaScope').textContent = d.tdTaskaScope;
+            document.getElementById('tableFooterNote').textContent = d.tableFooterNote;
+
+            document.getElementById('mapTitle').textContent = d.mapTitle;
+            document.getElementById('mapAddressText').innerHTML = d.mapAddressHtml;
+            document.getElementById('gmapsLinkText').textContent = d.gmapsLinkText;
+
+            document.getElementById('leftCardKicker').textContent = d.leftCardKicker;
+            document.getElementById('leftCardHeading').textContent = d.leftCardHeading;
+            document.getElementById('leftCardNote').textContent = d.leftCardNote;
+            document.getElementById('leftLi1').innerHTML = d.leftLi1Html;
+            document.getElementById('leftLi2').innerHTML = d.leftLi2Html;
+
+            document.getElementById('rightCardKicker').textContent = d.rightCardKicker;
+            document.getElementById('rightCardHeading').textContent = d.rightCardHeading;
+            document.getElementById('rightLi1').innerHTML = d.rightLi1Html;
+            document.getElementById('rightLi2').innerHTML = d.rightLi2Html;
+            document.getElementById('rightLi3').innerHTML = d.rightLi3Html;
+            document.getElementById('closingQuote').textContent = d.closingQuote;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nExperience[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nExperience[currentLang];
+            const topBtn = document.getElementById('topAudioBtn');
+            if (isPlaying) {
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const d = i18nExperience[currentLang];
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            if (audio) {
+                audio.addEventListener('play', () => syncMusicUI(true));
+                audio.addEventListener('pause', () => syncMusicUI(false));
+            }
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nExperience[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>

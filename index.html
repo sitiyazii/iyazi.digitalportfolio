@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" class="active" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- FOCUSED WELCOMING HOMEPAGE CONTENT -->
+    <main class="home-welcome-stage">
+        <section class="home-top-layout" aria-label="Welcome Introduction">
+
+            <!-- Primary Focus: Welcoming Message, Introduction, Invitation & Closing -->
+            <article class="welcome-invitation-card pop-up-item pop-delay-1">
+                <div class="welcome-invitation-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="welcomeEyebrow">A Personal Digital Sanctuary</p>
+                    <h2 class="welcome-greeting" id="welcomeGreeting">Warmest Welcome</h2>
+                    <div class="welcome-divider"></div>
+
+                    <p class="welcome-intro" id="welcomeIntro">
+                        Welcome to my personal website—a quiet, thoughtfully crafted corner where you can discover
+                        different parts of my journey, growth, and everyday inspirations at your own pace.
+                    </p>
+
+                    <p class="welcome-invite-line" id="welcomeInviteLine">
+                        Feel free to linger, turn the pages through the menu above, and explore the stories waiting
+                        ahead whenever curiosity calls.
+                    </p>
+
+                    <div class="welcome-actions">
+                        <a href="biodata.html" class="welcome-btn-primary" id="btnExplore">Begin Exploring</a>
+                        <a href="#home-photos" class="welcome-btn-secondary" id="btnSnapshots">See Snapshots</a>
+                    </div>
+
+                    <p class="welcome-closing" id="welcomeClosing">With warm regards, Iyazi</p>
+                </div>
+            </article>
+
+            <!-- Companion Card + Dedicated Ambient Music Control -->
+            <aside class="side-companion-stack">
+                <div class="olive-keepsake-card pop-up-item pop-delay-2">
+                    <div class="olive-inner-border">
+                        <div class="wax-seal-badge" onclick="showWelcomeAlert()" title="Click for a warm greeting">
+                            <span>SI</span>
+                        </div>
+                        <p class="card-kicker" id="openingNoteLabel">OPENING NOTE</p>
+                        <p class="ivory-note-light" id="openingNoteText">
+                            Every page holds a gentle window into who I am and the moments that shape my path.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="ambient-music-card pop-up-item pop-delay-3" aria-label="Ambient Background Music">
+                    <p class="ambient-music-label" id="ambientSoundLabel">Soft Background Sound</p>
+                    <p class="ambient-music-caption" id="musicStatusText">Set a calm mood while you browse</p>
+                    <button type="button"
+                            class="homepage-music-btn"
+                            id="homepageMusicBtn"
+                            aria-pressed="false"
+                            onclick="toggleAmbientMusic()">
+                        <span class="music-icon-glyph" id="musicIconGlyph">&#9835;</span>
+                        <span id="homepageMusicLabel">Play Music</span>
+                    </button>
+                </div>
+            </aside>
+
+        </section>
+
+        <!-- PERSONAL PHOTO SECTION DENGAN BINTANG 3D TERAPUNG SEKELILING BACKGROUND -->
+        <section id="home-photos" class="home-photo-section pop-up-item pop-delay-4" aria-label="Personal Photographs">
+
+            <!-- Lapisan Bintang 3D Sekeliling Background -->
+            <div class="photo-bg-stars" aria-hidden="true">
+                <div class="star-3d-wrap star-pos-1">
+                    <div class="star-3d star-gold star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-2">
+                    <div class="star-3d star-burgundy star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-3">
+                    <div class="star-3d star-olive star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-4">
+                    <div class="star-3d star-gold star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-5">
+                    <div class="star-3d star-burgundy star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-6">
+                    <div class="star-3d star-olive star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-7">
+                    <div class="star-3d star-gold star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+
+                <div class="star-3d-wrap star-pos-8">
+                    <div class="star-3d star-burgundy star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="photo-section-header">
+                <h3 class="photo-section-script" id="photoSectionTitle">Moments on My Desk</h3>
+                <p class="photo-section-subtitle" id="photoSectionSubtitle">
+                    A glimpse of quiet keepsakes framed softly like pages lifted from a personal diary.
+                </p>
+            </div>
+
+            <div class="scrapbook-photo-stage">
+                <figure class="arch-photo-frame floating-card">
+                    <img src="images/yaji.jpg" alt="First personal photograph of Siti Iyazi (yaji.jpg)">
+                    <figcaption class="photo-frame-caption" id="captionPhoto1">Soft mornings &amp; quiet moments</figcaption>
+                </figure>
+
+                <figure class="diary-photo-frame floating-card-alt">
+                    <img src="images/yazi.jpg" alt="Second personal photograph of Siti Iyazi (yazi.jpg)">
+                    <figcaption class="photo-frame-caption" id="captionPhoto2">Gentle days &amp; cherished memories</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- HOMEPAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nContent = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                eyebrow: 'A Personal Digital Sanctuary',
+                greeting: 'Warmest Welcome',
+                intro: 'Welcome to my personal website—a quiet, thoughtfully crafted corner where you can discover different parts of my journey, growth, and everyday inspirations at your own pace.',
+                invite: 'Feel free to linger, turn the pages through the menu above, and explore the stories waiting ahead whenever curiosity calls.',
+                btnExplore: 'Begin Exploring',
+                btnSnapshots: 'See Snapshots',
+                closing: 'With warm regards, Iyazi',
+                openingLabel: 'OPENING NOTE',
+                openingText: 'Every page holds a gentle window into who I am and the moments that shape my path.',
+                ambientLabel: 'Soft Background Sound',
+                musicIdle: 'Set a calm mood while you browse',
+                musicPlaying: 'Now playing soft background music',
+                musicError: 'Check audio/bgm.mp3 file path to play music',
+                playBtn: 'Play Music',
+                pauseBtn: 'Pause Music',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                photoTitle: 'Moments on My Desk',
+                photoSubtitle: 'A glimpse of quiet keepsakes framed softly like pages lifted from a personal diary.',
+                cap1: 'Soft mornings & quiet moments',
+                cap2: 'Gentle days & cherished memories',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                alertMsg: 'Warmest welcome! ✨\n\nThank you for stopping by my personal website. Feel free to explore the sections at your own pace.',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                eyebrow: 'Ruang Digital Peribadi',
+                greeting: 'Selamat Datang',
+                intro: 'Selamat datang ke laman web peribadi saya—sebuah ruang tenang yang disusun rapi untuk anda mengenali perjalanan, perkembangan, serta inspirasi harian saya mengikut rentak sendiri.',
+                invite: 'Silakan meluangkan masa, buka setiap halaman melalui menu di atas, dan terokai kisah yang menanti apabila rasa ingin tahu menyapa.',
+                btnExplore: 'Mula Menjelajah',
+                btnSnapshots: 'Lihat Gambar',
+                closing: 'Salam mesra, Iyazi',
+                openingLabel: 'NOTA PEMBUKA',
+                openingText: 'Setiap halaman membuka jendela kecil tentang diri saya dan momen yang membentuk perjalanan ini.',
+                ambientLabel: 'Latar Bunyi Lembut',
+                musicIdle: 'Suasana tenang sambil melayari laman',
+                musicPlaying: 'Sedang memainkan muzik latar lembut',
+                musicError: 'Semak laluan fail audio/bgm.mp3 untuk memainkan muzik',
+                playBtn: 'Main Muzik',
+                pauseBtn: 'Jeda Muzik',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                photoTitle: 'Momen Di Meja Saya',
+                photoSubtitle: 'Coretan kenangan ringkas yang dibingkai lembut seperti helaian diari peribadi.',
+                cap1: 'Pagi yang tenang & momen damai',
+                cap2: 'Hari-hari lembut & kenangan bermakna',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                alertMsg: 'Selamat datang! ✨\n\nTerima kasih kerana sudi singgah ke laman web peribadi saya. Silakan terokai setiap bahagian dengan tenang.',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nContent[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nContent[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('welcomeEyebrow').textContent = d.eyebrow;
+            document.getElementById('welcomeGreeting').textContent = d.greeting;
+            document.getElementById('welcomeIntro').textContent = d.intro;
+            document.getElementById('welcomeInviteLine').textContent = d.invite;
+            document.getElementById('btnExplore').textContent = d.btnExplore;
+            document.getElementById('btnSnapshots').textContent = d.btnSnapshots;
+            document.getElementById('welcomeClosing').textContent = d.closing;
+
+            document.getElementById('openingNoteLabel').textContent = d.openingLabel;
+            document.getElementById('openingNoteText').textContent = d.openingText;
+            document.getElementById('ambientSoundLabel').textContent = d.ambientLabel;
+
+            document.getElementById('photoSectionTitle').textContent = d.photoTitle;
+            document.getElementById('photoSectionSubtitle').textContent = d.photoSubtitle;
+            document.getElementById('captionPhoto1').textContent = d.cap1;
+            document.getElementById('captionPhoto2').textContent = d.cap2;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nContent[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function showWelcomeAlert() {
+            alert(i18nContent[currentLang].alertMsg);
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nContent[currentLang];
+            const mainBtn = document.getElementById('homepageMusicBtn');
+            const mainLabel = document.getElementById('homepageMusicLabel');
+            const statusText = document.getElementById('musicStatusText');
+            const topBtn = document.getElementById('topAudioBtn');
+
+            if (isPlaying) {
+                mainBtn.classList.add('is-playing');
+                mainBtn.setAttribute('aria-pressed', 'true');
+                mainLabel.textContent = d.pauseBtn;
+                statusText.textContent = d.musicPlaying;
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                mainBtn.classList.remove('is-playing');
+                mainBtn.setAttribute('aria-pressed', 'false');
+                mainLabel.textContent = d.playBtn;
+                statusText.textContent = d.musicIdle;
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const statusText = document.getElementById('musicStatusText');
+            const d = i18nContent[currentLang];
+
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    statusText.textContent = d.musicError;
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            audio.addEventListener('play', () => syncMusicUI(true));
+            audio.addEventListener('pause', () => syncMusicUI(false));
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nContent[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>

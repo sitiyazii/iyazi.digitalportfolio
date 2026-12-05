@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" class="active" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PURE HTML MARQUEE -->
+    <div class="biodata-marquee-wrap pop-up-item pop-delay-1" aria-label="Marquee">
+        <marquee class="biodata-marquee" id="marqueeText">HIGHSCHOOL MEMORIES &bull; UNIVERSITY MOMENTS &bull; PET LOVER &amp; LAKESIDE VIDEO ARCHIVE &bull; SCRAPBOOK KEEPSAKES</marquee>
+    </div>
+
+    <!-- GALLERY MAIN STAGE -->
+    <main class="biodata-stage">
+
+        <!-- HERO INTRO CARD -->
+        <section class="biodata-hero-grid" aria-label="Gallery Introduction" style="grid-template-columns: 1fr;">
+            <article class="biodata-main-card pop-up-item pop-delay-2">
+                <div class="biodata-main-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="galleryEyebrow">Visual Archive &amp; Motion Keepsakes</p>
+                    <h2 class="biodata-heading" id="galleryHeading">My Gallery</h2>
+                    <div class="welcome-divider"></div>
+
+                    <p class="biodata-lead" id="galleryLead">
+                        Some memories are quietly kept, not because we forgot, but because they still feel like home. 
+		</p>
+
+                    <div class="biodata-quick-links">
+                        <a href="#highschool-section" class="welcome-btn-primary" id="btnHs">Highschool Memories</a>
+                        <a href="#uni-section" class="welcome-btn-secondary" id="btnUni">Uni Memories</a>
+                        <a href="#pet-lover-section" class="welcome-btn-secondary" id="btnPet">Pet Lover Videos</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECTION 1: HIGHSCHOOL MEMORIES (8 PHOTOS) -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" id="highschool-section" aria-label="Highschool Memories" style="grid-template-columns: 1fr;">
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="hsTitle">1. Highschool Memories</h3>
+                <p class="biodata-small-note" id="hsDesc" style="margin-bottom: 18px;">
+                    We didn&rsquo;t know we were making memories, we were just having fun.
+                </p>
+
+                <div style="display: grid; grid-template-columns: repeat(4, minmax(180px, 1fr)); gap: 18px;">
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/balance-gp.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/tebu-sekor.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/akses-polaroid.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/tebu.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/duo.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/mirror.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/duo-2.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/koop.jpg" alt="Highschool Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                </div>
+            </article>
+        </section>
+
+        <!-- SECTION 2: UNI MEMORIES (8 PHOTOS) -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" id="uni-section" aria-label="University Memories" style="grid-template-columns: 1fr;">
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="uniTitle">2. Uni Memories</h3>
+                <p class="biodata-small-note" id="uniDesc" style="margin-bottom: 18px;">
+                    Grow through what you go through&mdash;one semester, one story, one quiet victory at a time.                
+	        </p>
+
+                <div style="display: grid; grid-template-columns: repeat(4, minmax(180px, 1fr)); gap: 18px;">
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/photobooth1.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/melaka.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/sem1.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/dekan.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/crime-net.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/trio.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/pasar-seni.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                    <figure style="margin: 0; background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 10px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.1);">
+                        <img src="images/fun-run.jpg" alt="University Memory" onclick="openPhotoModal(this.src, this.alt)" style="width: 100%; height: 185px; object-fit: cover; border-radius: 8px; display: block; cursor: zoom-in;">
+                    </figure>
+
+                </div>
+            </article>
+        </section>
+
+        <!-- SECTION 3: PET LOVER (VIDEOS: GINGER, SWAN & OLI) -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-4" id="pet-lover-section" aria-label="Pet Lover Videos" style="grid-template-columns: 1fr;">
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="petTitle">3. Pet Lover &amp; Lakeside Video</h3>
+                <p class="biodata-small-note" id="petDesc" style="margin-bottom: 18px;">
+                    In a world full of rush, small joys and still water remind us to breathe.
+                </p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
+
+                    <div style="background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 12px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.12);">
+                        <video controls preload="metadata" style="width: 100%; height: 205px; object-fit: cover; border-radius: 8px; background: #1d1815; display: block;">
+                            <source src="audio/ginger.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p style="margin: 10px 0 0; font-size: 0.85rem; color: var(--text-muted); text-align: center;" id="gingerCap">Ginger</p>
+                    </div>
+
+                    <div style="background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 12px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.12);">
+                        <video controls preload="metadata" style="width: 100%; height: 205px; object-fit: cover; border-radius: 8px; background: #1d1815; display: block;">
+                            <source src="audio/swan.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p style="margin: 10px 0 0; font-size: 0.85rem; color: var(--text-muted); text-align: center;" id="swanCap">Lakeside Swan</p>
+                    </div>
+
+                    <div style="background: var(--ivory-soft); border: 1.5px solid var(--gold-antique); border-radius: 12px; padding: 12px; box-shadow: 0 8px 20px rgba(44, 37, 32, 0.12);">
+                        <video controls preload="metadata" style="width: 100%; height: 205px; object-fit: cover; border-radius: 8px; background: #1d1815; display: block;">
+                            <source src="audio/oli.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p style="margin: 10px 0 0; font-size: 0.85rem; color: var(--text-muted); text-align: center;" id="oliCap">Oli</p>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- PHOTO LIGHTBOX MODAL -->
+    <div id="photoLightbox" onclick="closePhotoModal(event)" aria-hidden="true"
+         style="display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(24, 16, 14, 0.86); align-items: center; justify-content: center; padding: 20px;">
+        <div style="position: relative; max-width: 90vw; max-height: 88vh; background: var(--ivory-soft); border: 2px solid var(--gold-antique); border-radius: 14px; padding: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45); text-align: center;">
+            <button type="button" onclick="closePhotoModal(event, true)" aria-label="Close photo"
+                    style="position: absolute; top: 8px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--gold-antique); background: var(--burgundy-main); color: #fffdf9; font-size: 1.15rem; line-height: 1; cursor: pointer;">
+                &times;
+            </button>
+            <img id="lightboxImg" src="" alt="" style="max-width: 82vw; max-height: 76vh; object-fit: contain; border-radius: 8px; display: block; margin: 0 auto;">
+            <p id="lightboxCaption" style="margin: 10px 0 0; font-size: 0.9rem; color: var(--text-dark); font-weight: 500;"></p>
+        </div>
+    </div>
+
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- PAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nGallery = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                marquee: 'HIGHSCHOOL MEMORIES • UNIVERSITY MOMENTS • PET LOVER & LAKESIDE VIDEO ARCHIVE • SCRAPBOOK KEEPSAKES',
+                galleryEyebrow: 'Visual Archive & Motion Keepsakes',
+                galleryHeading: 'My Gallery',
+                galleryLead: 'Some memories are quietly kept, not because we forgot, but because they still feel like home. Tap any photo to view it larger.',
+                btnHs: 'Highschool Memories',
+                btnUni: 'Uni Memories',
+                btnPet: 'Pet Lover Videos',
+                hsTitle: '1. Highschool Memories',
+                hsDesc: "We didn't know we were making memories, we were just having fun. Tap any photo to enlarge.",
+                uniTitle: '2. Uni Memories',
+                uniDesc: 'Grow through what you go through—one semester, one story, one quiet victory at a time. Tap any photo to enlarge.',
+                petTitle: '3. Pet Lover & Lakeside Video',
+                petDescHtml: 'In a world full of rush, small joys and still water remind us to breathe.',
+                gingerCap: 'Ginger',
+                swanCap: 'Lakeside Swan',
+                oliCap: 'Oli',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                marquee: 'KENANGAN SEKOLAH MENENGAH • MOMEN UNIVERSITI • ARKIB VIDEO HAIWAN KESAYANGAN & TASIK • KOLEKSI SKRAPBUK',
+                galleryEyebrow: 'Arkib Visual & Rakaman Kenangan',
+                galleryHeading: 'Galeri Saya',
+                galleryLead: 'Ada kenangan yang disimpan diam-diam, bukan sebab dilupa, tapi sebab rasanya masih macam rumah.',
+                btnHs: 'Kenangan Sekolah Menengah',
+                btnUni: 'Kenangan Universiti',
+                btnPet: 'Video Haiwan Kesayangan',
+                hsTitle: '1. Highschool Memories',
+                hsDesc: 'Masa tu kita tak sedar pun sedang cipta kenangan, kita cuma tahu ketawa sama-sama.',
+                uniTitle: '2. Uni Memories',
+                uniDesc: 'Tumbuh perlahan-lahan melalui setiap fasa—satu semester, satu cerita, satu kejayaan kecil.',
+                petTitle: '3. Pet Lover & Lakeside Video',
+                petDescHtml: 'Di tengah hari-hari yang laju, manja kecil dan air yang tenang ingatkan kita untuk tarik nafas sekejap.',
+                gingerCap: 'Ginger',
+                swanCap: 'Angsa di Tasik',
+                oliCap: 'Oli',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">4 December 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function openPhotoModal(src, alt) {
+            const modal = document.getElementById('photoLightbox');
+            const img = document.getElementById('lightboxImg');
+            const cap = document.getElementById('lightboxCaption');
+            if (!modal || !img) return;
+            img.src = src;
+            img.alt = alt || 'Gallery Photo';
+            cap.textContent = alt || '';
+            modal.style.display = 'flex';
+            modal.setAttribute('aria-hidden', 'false');
+        }
+
+        function closePhotoModal(event, forceClose) {
+            const modal = document.getElementById('photoLightbox');
+            if (!modal) return;
+            if (forceClose || event.target === modal) {
+                modal.style.display = 'none';
+                modal.setAttribute('aria-hidden', 'true');
+            }
+        }
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closePhotoModal(event, true);
+            }
+        });
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nGallery[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nGallery[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('marqueeText').textContent = d.marquee;
+            document.getElementById('galleryEyebrow').textContent = d.galleryEyebrow;
+            document.getElementById('galleryHeading').textContent = d.galleryHeading;
+            document.getElementById('galleryLead').textContent = d.galleryLead;
+            document.getElementById('btnHs').textContent = d.btnHs;
+            document.getElementById('btnUni').textContent = d.btnUni;
+            document.getElementById('btnPet').textContent = d.btnPet;
+
+            document.getElementById('hsTitle').textContent = d.hsTitle;
+            document.getElementById('hsDesc').textContent = d.hsDesc;
+
+            document.getElementById('uniTitle').textContent = d.uniTitle;
+            document.getElementById('uniDesc').textContent = d.uniDesc;
+
+            document.getElementById('petTitle').textContent = d.petTitle;
+            document.getElementById('petDesc').innerHTML = d.petDescHtml;
+            document.getElementById('gingerCap').textContent = d.gingerCap;
+            document.getElementById('swanCap').textContent = d.swanCap;
+            document.getElementById('oliCap').textContent = d.oliCap;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nGallery[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nGallery[currentLang];
+            const topBtn = document.getElementById('topAudioBtn');
+            if (isPlaying) {
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const d = i18nGallery[currentLang];
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            if (audio) {
+                audio.addEventListener('play', () => syncMusicUI(true));
+                audio.addEventListener('pause', () => syncMusicUI(false));
+            }
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nGallery[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" class="active" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PURE HTML MARQUEE -->
+    <div class="biodata-marquee-wrap pop-up-item pop-delay-1" aria-label="Marquee">
+        <marquee class="biodata-marquee" id="marqueeText">SRA JAIM TAMAN TASIK UTAMA &bull; SK TUN SAS &bull; SMK AYER KEROH &bull; UITM SEGAMAT DIPLOMA IN INFORMATION MANAGEMENT</marquee>
+    </div>
+
+    <!-- EDUCATION MAIN STAGE -->
+    <main class="biodata-stage">
+
+        <!-- TOP GRID: FEATURED PHOTO + COMPLEX ACADEMIC TABLE CARD -->
+        <section class="biodata-hero-grid" aria-label="Education Overview and Academic Table">
+
+            <!-- Education Keepsake Photo Card -->
+            <figure class="biodata-portrait-card pop-up-item pop-delay-2">
+                <img src="images/kroni-gegel.jpg" alt="Education milestone keepsake of Siti Iyazi Binti Hamzah">
+                <figcaption class="biodata-portrait-caption" id="portraitCaption">Siti Iyazi &bull; Academic Chronicle</figcaption>
+            </figure>
+
+            <!-- Main Burgundy Education Card with Complex Table -->
+            <article class="biodata-main-card pop-up-item pop-delay-2">
+                <div class="biodata-main-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="eduEyebrow">Academic Journey &amp; Milestones</p>
+                    <h2 class="biodata-heading" id="eduHeading">My Education</h2>
+                    <div class="welcome-divider"></div>
+
+                    <p class="biodata-lead" id="eduLead">
+                        A steady learning path from <abbr title="Sekolah Rendah Agama">SRA</abbr> <abbr title="Jabatan Agama Islam Melaka">JAIM</abbr> and <abbr title="Sekolah Kebangsaan">SK</abbr> roots to <abbr title="Sekolah Menengah Kebangsaan">SMK</abbr> and pursuing a Diploma in Information Management at <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat.
+                    </p>
+
+                    <table class="biodata-table">
+                        <tbody>
+                            <tr>
+                                <th colspan="2" id="thPrimaryHeader">Primary &amp; Religious School Foundations (Standard 1–6)</th>
+                            </tr>
+                            <tr>
+                                <th id="thSra">
+                                    <img src="images/jaim.jpg" alt="Logo SRA JAIM Taman Tasik Utama" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;">
+                                    <div>SRA JAIM<br>(Taman Tasik Utama)</div>
+                                </th>
+                                <td id="tdSra"><strong>Standard 1–6</strong> &bull; Achievement: <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> <strong>8A</strong></td>
+                            </tr>
+                            <tr>
+                                <th id="thSk">
+                                    <img src="images/tunsas.jpg" alt="Logo SK Tun Syed Ahmad Shahabudin" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;">
+                                    <div>SK Tun Syed Ahmad Shahabudin<br>(SK Tun Sas)</div>
+                                </th>
+                                <td id="tdSk"><strong>Standard 1–6</strong> &bull; Foundational primary education in Melaka</td>
+                            </tr>
+                            <tr>
+                                <th colspan="2" id="thSecondaryHeader">Secondary &amp; Tertiary Journey</th>
+                            </tr>
+                            <tr>
+                                <th id="thSmk">
+                                    <img src="images/akses.jpg" alt="Logo SMK Ayer Keroh" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;">
+                                    <div>SMK Ayer Keroh</div>
+                                </th>
+                                <td id="tdSmk"><strong>Form 1–5</strong> (Arts Stream) &bull; Achievement: <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> <em>Alhamdulillah</em> <strong>5A</strong> &amp; Assistant Secretary of Cooperative Prefects</td>
+                            </tr>
+                            <tr>
+                                <th rowspan="2" id="thUitm">
+                                    <img src="images/uitm.jpg" alt="Logo Universiti Teknologi MARA" style="width: 56px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;">
+                                    <div>UiTM Segamat<br>(Johor Branch)</div>
+                                </th>
+                                <td id="tdUitm1"><strong>Program:</strong> Diploma in Information Management &bull; Currently in <strong>Sem 5</strong> (Final Semester)</td>
+                            </tr>
+                            <tr>
+                                <td id="tdUitm2"><strong>Timeline &amp; Achievement:</strong> Entered late 2024, graduating early 2027 &bull; <strong>Dean's List</strong> starting from <strong>Sem 3</strong> &bull; <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer">UiTM Johor Portal</a></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" id="tdSummaryRow" style="text-align: center; font-style: italic; color: #e3c792;">
+                                    Consistent growth from 8A (<abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>) &amp; 5A (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>) to Dean's List in Sem 3–5 at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="biodata-quick-links">
+                        <a href="experience.html" class="welcome-btn-primary" id="btnExperience">My Experience</a>
+                        <a href="family.html" class="welcome-btn-secondary" id="btnFamily">My Family</a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- SCHOOL & UNIVERSITY BREAKDOWN CARDS -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" aria-label="School and University Breakdown">
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="schoolCardTitle">Primary &amp; Secondary Schools</h3>
+                <ul class="hobby-bullet-list">
+                    <li id="schoolLi1"><strong>Sekolah Rendah Agama JAIM (Taman Tasik Utama):</strong> Standard 1–6 &bull; Achieved <strong>8A</strong> in <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>.</li>
+                    <li id="schoolLi2"><strong>Sekolah Kebangsaan Tun Syed Ahmad Shahabudin (SK Tun Sas):</strong> Standard 1–6 primary schooling.</li>
+                    <li id="schoolLi3"><strong>SMK Ayer Keroh:</strong> Form 1–5 in the Arts stream &bull; Achieved <strong>5A</strong> in <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> (<em>Alhamdulillah</em>) and served as <strong>Assistant Secretary of Cooperative Prefects</strong> (<em>Naib Setiausaha Pengawas Koperasi</em>).</li>
+                </ul>
+            </article>
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="uniCardTitle">Universiti Teknologi MARA (UiTM Segamat)</h3>
+                <ol class="colour-ordered-list">
+                    <li id="uniOl1"><strong>Campus &amp; Course:</strong> <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat, Johor Branch &bull; Diploma in Information Management.</li>
+                    <li id="uniOl2"><strong>Current Stage:</strong> Currently pursuing the diploma at <strong>Semester 5</strong> (Last Semester).</li>
+                    <li id="uniOl3"><strong>Academic Achievement:</strong> Earned <strong>Dean's List</strong> starting from <strong>Semester 3</strong> onwards.</li>
+                    <li id="uniOl4"><strong>Study Period:</strong> Joined at the end of <strong>2024</strong> and scheduled to complete in early <strong>2027</strong>.</li>
+                </ol>
+            </article>
+
+        </section>
+
+        <!-- FLOATING 3D STARS + ACADEMIC REFLECTION & HIGHLIGHTS -->
+        <div class="biodata-mid-section">
+
+            <div class="photo-bg-stars" aria-hidden="true">
+                <div class="star-3d-wrap star-pos-1">
+                    <div class="star-3d star-gold star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-2">
+                    <div class="star-3d star-burgundy star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-7">
+                    <div class="star-3d star-olive star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-8">
+                    <div class="star-3d star-gold star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="biodata-lower-grid">
+
+                <!-- LEFT CARD: SCHOOL YEARS & LEADERSHIP -->
+                <section class="spotify-stationery-card pop-up-item pop-delay-3" aria-label="School Years and Leadership">
+                    <p class="ambient-music-label" id="leftCardKicker">SRA JAIM &bull; SK TUN SAS &bull; SMK AYER KEROH</p>
+                    <h3 class="biodata-sub-script" id="leftCardHeading">Schooling Roots</h3>
+                    <p class="biodata-small-note" id="leftCardNote">
+                        Early milestones from Standard 1–6 up to Form 1–5 leadership and <abbr title="Sijil Pelajaran Malaysia">SPM</abbr>.
+                    </p>
+
+                    <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 14px;">
+                        <img src="images/jaim.jpg" alt="SRA JAIM logo" style="width: 34px; height: 34px; object-fit: contain;">
+                        <img src="images/tunsas.jpg" alt="SK Tun Sas logo" style="width: 34px; height: 34px; object-fit: contain;">
+                        <img src="images/akses.jpg" alt="SMK Ayer Keroh logo" style="width: 34px; height: 34px; object-fit: contain;">
+                    </div>
+
+                    <ul class="biodata-custom-list" style="color: var(--text-dark);">
+                        <li id="leftLi1" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong><abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> 8A:</strong> Strong start at SRA JAIM Taman Tasik Utama (Standard 1–6).</li>
+                        <li id="leftLi2" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong>SK Tun Sas:</strong> Primary school memories from Standard 1 to 6.</li>
+                        <li id="leftLi3" style="color: var(--text-dark); border-bottom-color: rgba(94, 84, 75, 0.25);"><strong><abbr title="Sijil Pelajaran Malaysia">SPM</abbr> 5A &amp; Leadership:</strong> Arts stream at SMK Ayer Keroh with Assistant Secretary of Cooperative Prefects duty.</li>
+                    </ul>
+                </section>
+
+                <!-- RIGHT CARD: UITM DIPLOMA MILESTONE -->
+                <section class="values-stationery-card pop-up-item pop-delay-4" aria-label="UiTM Diploma Milestone">
+                    <div class="olive-inner-border">
+                        <p class="card-kicker" id="rightCardKicker">UITM SEGAMAT &bull; SEM 5 (FINAL SEM)</p>
+                        <h3 class="biodata-sub-script" id="rightCardHeading" style="color: #fffdf9;">Diploma Journey</h3>
+
+                        <div style="display: flex; justify-content: center; margin-bottom: 14px;">
+                            <img src="images/uitm.jpg" alt="UiTM logo" style="height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 3px 8px;">
+                        </div>
+
+                        <ul class="biodata-custom-list">
+                            <li id="rightLi1"><strong>Information Management:</strong> Pursuing Diploma at UiTM Segamat, Johor Branch.</li>
+                            <li id="rightLi2"><strong>Dean's List Streak:</strong> Achieved Dean's List starting from Sem 3.</li>
+                            <li id="rightLi3"><strong>Final Stretch:</strong> Currently in Sem 5 (last sem), from late 2024 to early 2027.</li>
+                            <li id="rightLi4"><strong>External Reference:</strong> <a href="https://www.uitm.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">Official UiTM Website</a></li>
+                        </ul>
+
+                        <p class="biodata-closing-quote" id="closingQuote">"Every semester adds another step closer to the finish line."</p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- PAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nEducation = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                marquee: 'SRA JAIM TAMAN TASIK UTAMA • SK TUN SAS • SMK AYER KEROH • UITM SEGAMAT DIPLOMA IN INFORMATION MANAGEMENT',
+                portraitCap: 'Siti Iyazi • Academic Chronicle',
+                eduEyebrow: 'Academic Journey & Milestones',
+                eduHeading: 'My Education',
+                eduLeadHtml: 'A steady learning path from <abbr title="Sekolah Rendah Agama">SRA</abbr> <abbr title="Jabatan Agama Islam Melaka">JAIM</abbr> and <abbr title="Sekolah Kebangsaan">SK</abbr> roots to <abbr title="Sekolah Menengah Kebangsaan">SMK</abbr> and pursuing a Diploma in Information Management at <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat.',
+                thPrimaryHeader: 'Primary & Religious School Foundations (Standard 1–6)',
+                thSraHtml: '<img src="images/jaim.jpg" alt="Logo SRA JAIM Taman Tasik Utama" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SRA JAIM<br>(Taman Tasik Utama)</div>',
+                tdSraHtml: '<strong>Standard 1–6</strong> &bull; Achievement: <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> <strong>8A</strong>',
+                thSkHtml: '<img src="images/tunsas.jpg" alt="Logo SK Tun Syed Ahmad Shahabudin" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SK Tun Syed Ahmad Shahabudin<br>(SK Tun Sas)</div>',
+                tdSkHtml: '<strong>Standard 1–6</strong> &bull; Foundational primary education in Melaka',
+                thSecondaryHeader: 'Secondary & Tertiary Journey',
+                thSmkHtml: '<img src="images/akses.jpg" alt="Logo SMK Ayer Keroh" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SMK Ayer Keroh</div>',
+                tdSmkHtml: '<strong>Form 1–5</strong> (Arts Stream) &bull; Achievement: <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> <em>Alhamdulillah</em> <strong>5A</strong> &amp; Assistant Secretary of Cooperative Prefects',
+                thUitmHtml: '<img src="images/uitm.jpg" alt="Logo Universiti Teknologi MARA" style="width: 56px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>UiTM Segamat<br>(Johor Branch)</div>',
+                tdUitm1Html: '<strong>Program:</strong> Diploma in Information Management &bull; Currently in <strong>Sem 5</strong> (Final Semester)',
+                tdUitm2Html: '<strong>Timeline &amp; Achievement:</strong> Entered late 2024, graduating early 2027 &bull; <strong>Dean\'s List</strong> starting from <strong>Sem 3</strong> &bull; <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer">UiTM Johor Portal</a>',
+                tdSummaryRowHtml: 'Consistent growth from 8A (<abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>) &amp; 5A (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>) to Dean\'s List in Sem 3–5 at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.',
+                btnExperience: 'My Experience',
+                btnFamily: 'My Family',
+                schoolCardTitle: 'Primary & Secondary Schools',
+                schoolLi1Html: '<strong>Sekolah Rendah Agama JAIM (Taman Tasik Utama):</strong> Standard 1–6 &bull; Achieved <strong>8A</strong> in <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>.',
+                schoolLi2Html: '<strong>Sekolah Kebangsaan Tun Syed Ahmad Shahabudin (SK Tun Sas):</strong> Standard 1–6 primary schooling.',
+                schoolLi3Html: '<strong>SMK Ayer Keroh:</strong> Form 1–5 in the Arts stream &bull; Achieved <strong>5A</strong> in <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> (<em>Alhamdulillah</em>) and served as <strong>Assistant Secretary of Cooperative Prefects</strong> (<em>Naib Setiausaha Pengawas Koperasi</em>).',
+                uniCardTitle: 'Universiti Teknologi MARA (UiTM Segamat)',
+                uniOl1Html: '<strong>Campus &amp; Course:</strong> <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat, Johor Branch &bull; Diploma in Information Management.',
+                uniOl2Html: '<strong>Current Stage:</strong> Currently pursuing the diploma at <strong>Semester 5</strong> (Last Semester).',
+                uniOl3Html: '<strong>Academic Achievement:</strong> Earned <strong>Dean\'s List</strong> starting from <strong>Semester 3</strong> onwards.',
+                uniOl4Html: '<strong>Study Period:</strong> Joined at the end of <strong>2024</strong> and scheduled to complete in early <strong>2027</strong>.',
+                leftCardKicker: 'SRA JAIM • SK TUN SAS • SMK AYER KEROH',
+                leftCardHeading: 'Schooling Roots',
+                leftCardNoteHtml: 'Early milestones from Standard 1–6 up to Form 1–5 leadership and <abbr title="Sijil Pelajaran Malaysia">SPM</abbr>.',
+                leftLi1Html: '<strong><abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> 8A:</strong> Strong start at SRA JAIM Taman Tasik Utama (Standard 1–6).',
+                leftLi2Html: '<strong>SK Tun Sas:</strong> Primary school memories from Standard 1 to 6.',
+                leftLi3Html: '<strong><abbr title="Sijil Pelajaran Malaysia">SPM</abbr> 5A &amp; Leadership:</strong> Arts stream at SMK Ayer Keroh with Assistant Secretary of Cooperative Prefects duty.',
+                rightCardKicker: 'UITM SEGAMAT • SEM 5 (FINAL SEM)',
+                rightCardHeading: 'Diploma Journey',
+                rightLi1Html: '<strong>Information Management:</strong> Pursuing Diploma at UiTM Segamat, Johor Branch.',
+                rightLi2Html: '<strong>Dean\'s List Streak:</strong> Achieved Dean\'s List starting from Sem 3.',
+                rightLi3Html: '<strong>Final Stretch:</strong> Currently in Sem 5 (last sem), from late 2024 to early 2027.',
+                rightLi4Html: '<strong>External Reference:</strong> <a href="https://www.uitm.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">Official UiTM Website</a>',
+                closingQuote: '"Every semester adds another step closer to the finish line."',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                marquee: 'SRA JAIM TAMAN TASIK UTAMA • SK TUN SAS • SMK AYER KEROH • UITM SEGAMAT DIPLOMA PENGURUSAN MAKLUMAT',
+                portraitCap: 'Siti Iyazi • Arkib Pendidikan',
+                eduEyebrow: 'Perjalanan Akademik & Pencapaian',
+                eduHeading: 'Pendidikan Saya',
+                eduLeadHtml: 'Perjalanan pembelajaran yang konsisten bermula dari <abbr title="Sekolah Rendah Agama">SRA</abbr> <abbr title="Jabatan Agama Islam Melaka">JAIM</abbr> dan <abbr title="Sekolah Kebangsaan">SK</abbr>, ke <abbr title="Sekolah Menengah Kebangsaan">SMK</abbr>, dan kini meneruskan Diploma Pengurusan Maklumat di <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat.',
+                thPrimaryHeader: 'Asas Sekolah Rendah & Agama (Darjah 1–6)',
+                thSraHtml: '<img src="images/jaim.jpg" alt="Logo SRA JAIM Taman Tasik Utama" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SRA JAIM<br>(Taman Tasik Utama)</div>',
+                tdSraHtml: '<strong>Darjah 1–6</strong> &bull; Pencapaian: <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> <strong>8A</strong>',
+                thSkHtml: '<img src="images/tunsas.jpg" alt="Logo SK Tun Syed Ahmad Shahabudin" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SK Tun Syed Ahmad Shahabudin<br>(SK Tun Sas)</div>',
+                tdSkHtml: '<strong>Darjah 1–6</strong> &bull; Pendidikan sekolah rendah di Melaka',
+                thSecondaryHeader: 'Perjalanan Menengah & Pengajian Tinggi',
+                thSmkHtml: '<img src="images/akses.jpg" alt="Logo SMK Ayer Keroh" style="width: 36px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>SMK Ayer Keroh</div>',
+                tdSmkHtml: '<strong>Tingkatan 1–5</strong> (Aliran Sastera) &bull; Pencapaian: <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> <em>Alhamdulillah</em> <strong>5A</strong> &amp; Naib Setiausaha Pengawas Koperasi',
+                thUitmHtml: '<img src="images/uitm.jpg" alt="Logo Universiti Teknologi MARA" style="width: 56px; height: 36px; object-fit: contain; background: #fffdf9; border-radius: 6px; padding: 2px; margin-bottom: 6px;"><div>UiTM Segamat<br>(Cawangan Johor)</div>',
+                tdUitm1Html: '<strong>Program:</strong> Diploma Pengurusan Maklumat &bull; Kini di <strong>Sem 5</strong> (Semester Akhir)',
+                tdUitm2Html: '<strong>Tempoh &amp; Pencapaian:</strong> Masuk akhir 2024, tamat awal 2027 &bull; <strong>Dean\'s List</strong> bermula <strong>Sem 3</strong> &bull; <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer">Portal UiTM Johor</a>',
+                tdSummaryRowHtml: 'Perkembangan konsisten daripada 8A (<abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>) &amp; 5A (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>) hingga Dean\'s List pada Sem 3–5 di <abbr title="Universiti Teknologi MARA">UiTM</abbr>.',
+                btnExperience: 'Pengalaman Saya',
+                btnFamily: 'Keluarga Saya',
+                schoolCardTitle: 'Sekolah Rendah & Menengah',
+                schoolLi1Html: '<strong>Sekolah Rendah Agama JAIM (Taman Tasik Utama):</strong> Darjah 1–6 &bull; Memperoleh <strong>8A</strong> dalam <abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr>.',
+                schoolLi2Html: '<strong>Sekolah Kebangsaan Tun Syed Ahmad Shahabudin (SK Tun Sas):</strong> Persekolahan rendah Darjah 1–6.',
+                schoolLi3Html: '<strong>SMK Ayer Keroh:</strong> Tingkatan 1–5 aliran Sastera &bull; Memperoleh <strong>5A</strong> dalam <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> (<em>Alhamdulillah</em>) dan memegang jawatan <strong>Naib Setiausaha Pengawas Koperasi</strong>.',
+                uniCardTitle: 'Universiti Teknologi MARA (UiTM Segamat)',
+                uniOl1Html: '<strong>Kampus &amp; Kursus:</strong> <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat, Cawangan Johor &bull; Diploma Pengurusan Maklumat.',
+                uniOl2Html: '<strong>Tahap Semasa:</strong> Sedang meneruskan pengajian diploma di <strong>Semester 5</strong> (Semester Akhir).',
+                uniOl3Html: '<strong>Pencapaian Akademik:</strong> Mendapat <strong>Dean\'s List</strong> bermula dari <strong>Semester 3</strong>.',
+                uniOl4Html: '<strong>Tempoh Pengajian:</strong> Masuk pada akhir tahun <strong>2024</strong> dan dijangka tamat pada awal <strong>2027</strong>.',
+                leftCardKicker: 'SRA JAIM • SK TUN SAS • SMK AYER KEROH',
+                leftCardHeading: 'Akar Persekolahan',
+                leftCardNoteHtml: 'Kenangan dan pencapaian dari Darjah 1–6 hingga kepimpinan Tingkatan 1–5 dan <abbr title="Sijil Pelajaran Malaysia">SPM</abbr>.',
+                leftLi1Html: '<strong><abbr title="Ujian Penilaian Kelas KAFA">UPKK</abbr> 8A:</strong> Permulaan kukuh di SRA JAIM Taman Tasik Utama (Darjah 1–6).',
+                leftLi2Html: '<strong>SK Tun Sas:</strong> Kenangan sekolah rendah dari Darjah 1 hingga 6.',
+                leftLi3Html: '<strong><abbr title="Sijil Pelajaran Malaysia">SPM</abbr> 5A &amp; Kepimpinan:</strong> Aliran Sastera di SMK Ayer Keroh serta tugas Naib Setiausaha Pengawas Koperasi.',
+                rightCardKicker: 'UITM SEGAMAT • SEM 5 (SEM AKHIR)',
+                rightCardHeading: 'Perjalanan Diploma',
+                rightLi1Html: '<strong>Pengurusan Maklumat:</strong> Meneruskan Diploma di UiTM Segamat, Cawangan Johor.',
+                rightLi2Html: '<strong>Dean\'s List:</strong> Meraih Dean\'s List bermula pada Sem 3.',
+                rightLi3Html: '<strong>Semester Akhir:</strong> Kini di Sem 5 (last sem), dari akhir 2024 hingga awal 2027.',
+                rightLi4Html: '<strong>Rujukan Luar:</strong> <a href="https://www.uitm.edu.my/" target="_blank" rel="noopener noreferrer" style="color: #e3c792;">Laman Rasmi UiTM</a>',
+                closingQuote: '"Setiap semester mendekatkan lagi langkah ke garis penamat."',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nEducation[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nEducation[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('marqueeText').textContent = d.marquee;
+            document.getElementById('portraitCaption').textContent = d.portraitCap;
+            document.getElementById('eduEyebrow').textContent = d.eduEyebrow;
+            document.getElementById('eduHeading').textContent = d.eduHeading;
+            document.getElementById('eduLead').innerHTML = d.eduLeadHtml;
+
+            document.getElementById('thPrimaryHeader').textContent = d.thPrimaryHeader;
+            document.getElementById('thSra').innerHTML = d.thSraHtml;
+            document.getElementById('tdSra').innerHTML = d.tdSraHtml;
+            document.getElementById('thSk').innerHTML = d.thSkHtml;
+            document.getElementById('tdSk').innerHTML = d.tdSkHtml;
+            document.getElementById('thSecondaryHeader').textContent = d.thSecondaryHeader;
+            document.getElementById('thSmk').innerHTML = d.thSmkHtml;
+            document.getElementById('tdSmk').innerHTML = d.tdSmkHtml;
+            document.getElementById('thUitm').innerHTML = d.thUitmHtml;
+            document.getElementById('tdUitm1').innerHTML = d.tdUitm1Html;
+            document.getElementById('tdUitm2').innerHTML = d.tdUitm2Html;
+            document.getElementById('tdSummaryRow').innerHTML = d.tdSummaryRowHtml;
+
+            document.getElementById('btnExperience').textContent = d.btnExperience;
+            document.getElementById('btnFamily').textContent = d.btnFamily;
+
+            document.getElementById('schoolCardTitle').textContent = d.schoolCardTitle;
+            document.getElementById('schoolLi1').innerHTML = d.schoolLi1Html;
+            document.getElementById('schoolLi2').innerHTML = d.schoolLi2Html;
+            document.getElementById('schoolLi3').innerHTML = d.schoolLi3Html;
+
+            document.getElementById('uniCardTitle').textContent = d.uniCardTitle;
+            document.getElementById('uniOl1').innerHTML = d.uniOl1Html;
+            document.getElementById('uniOl2').innerHTML = d.uniOl2Html;
+            document.getElementById('uniOl3').innerHTML = d.uniOl3Html;
+            document.getElementById('uniOl4').innerHTML = d.uniOl4Html;
+
+            document.getElementById('leftCardKicker').textContent = d.leftCardKicker;
+            document.getElementById('leftCardHeading').textContent = d.leftCardHeading;
+            document.getElementById('leftCardNote').innerHTML = d.leftCardNoteHtml;
+            document.getElementById('leftLi1').innerHTML = d.leftLi1Html;
+            document.getElementById('leftLi2').innerHTML = d.leftLi2Html;
+            document.getElementById('leftLi3').innerHTML = d.leftLi3Html;
+
+            document.getElementById('rightCardKicker').textContent = d.rightCardKicker;
+            document.getElementById('rightCardHeading').textContent = d.rightCardHeading;
+            document.getElementById('rightLi1').innerHTML = d.rightLi1Html;
+            document.getElementById('rightLi2').innerHTML = d.rightLi2Html;
+            document.getElementById('rightLi3').innerHTML = d.rightLi3Html;
+            document.getElementById('rightLi4').innerHTML = d.rightLi4Html;
+            document.getElementById('closingQuote').textContent = d.closingQuote;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nEducation[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nEducation[currentLang];
+            const topBtn = document.getElementById('topAudioBtn');
+            if (isPlaying) {
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const d = i18nEducation[currentLang];
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            if (audio) {
+                audio.addEventListener('play', () => syncMusicUI(true));
+                audio.addEventListener('pause', () => syncMusicUI(false));
+            }
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nEducation[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>

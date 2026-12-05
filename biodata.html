@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata | Siti Iyazi Binti Hamzah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span id="live-clock">Loading date &amp; time...</span>
+        </div>
+        <div class="utility-right">
+            <div class="lang-switch-group" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
+                <button type="button" class="lang-btn" id="langBmBtn" onclick="setLanguage('bm')">BM</button>
+            </div>
+            <button type="button" onclick="toggleTextOnly()" class="utility-btn" id="textModeBtn" title="Switch to high-contrast text-only view">
+                &#128065; Text-Only Mode (Accessibility)
+            </button>
+            <button type="button" onclick="toggleAmbientMusic()" class="utility-btn" id="topAudioBtn">
+                &#9835; Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- AMBIENT BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="audio/bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- HEADER, IDENTITY, LOGO & NAVIGATION MENU -->
+    <header class="main-header" id="top">
+        <div class="header-monogram">SI</div>
+        <h1 class="site-title">Siti Iyazi Binti Hamzah</h1>
+        <p class="site-subtitle" id="siteSubtitleText">DIGITAL PORTFOLIO &bull; INFORMATION MANAGEMENT</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" data-i18n="navHome">Home</a></li>
+                <li><a href="biodata.html" class="active" data-i18n="navBiodata">Biodata</a></li>
+                <li><a href="experience.html" data-i18n="navExperience">Experience</a></li>
+                <li><a href="education.html" data-i18n="navEducation">Education</a></li>
+                <li><a href="family.html" data-i18n="navFamily">Family</a></li>
+                <li><a href="gallery.html" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#footer-note" data-i18n="navNote">Note</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PURE HTML MARQUEE -->
+    <div class="biodata-marquee-wrap pop-up-item pop-delay-1" aria-label="Marquee">
+        <marquee class="biodata-marquee" id="marqueeText">I LOVE FIRASAT BY MARCELL</marquee>
+    </div>
+
+    <!-- BIODATA MAIN STAGE -->
+    <main class="biodata-stage">
+
+        <!-- TOP GRID: PROFILE PHOTO + PERSONAL PROFILE CARD -->
+        <section class="biodata-hero-grid" aria-label="Personal Profile">
+
+            <!-- Portrait Card -->
+            <figure class="biodata-portrait-card pop-up-item pop-delay-2">
+                <img src="images/bio.jpg" alt="Portrait of Siti Iyazi Binti Hamzah">
+                <figcaption class="biodata-portrait-caption" id="portraitCaption">Siti Iyazi &bull; Personal Note</figcaption>
+            </figure>
+
+            <!-- Main Burgundy Biodata Dossier -->
+            <article class="biodata-main-card pop-up-item pop-delay-2">
+                <div class="biodata-main-frame">
+                    <div class="welcome-flourish">&#10022; &bull; &#10022;</div>
+                    <p class="welcome-eyebrow" id="bioEyebrow">Personal Profile &amp; Identity</p>
+                    <h2 class="biodata-heading" id="aboutHeading">About Me</h2>
+                    <div class="welcome-divider"></div>
+
+                    <p class="biodata-lead" id="bioLead">
+                        Hello, I am <strong>Siti Iyazi Binti Hamzah</strong>—someone who appreciates calm mornings,
+                        meaningful aesthetics, neat organization, and gentle storytelling through digital spaces.
+                    </p>
+
+                    <table class="biodata-table">
+                        <tbody>
+                            <tr>
+                                <th id="lblFullName">Full Name</th>
+                                <td>Siti Iyazi Binti Hamzah</td>
+                            </tr>
+                            <tr>
+                                <th id="lblNickname">Nickname</th>
+                                <td>Yaji / Jiji</td>
+                            </tr>
+                            <tr>
+                                <th id="lblOrigin">Origin / Base</th>
+                                <td id="valOrigin">Johor &amp; Melaka, Malaysia</td>
+                            </tr>
+                            <tr>
+                                <th id="lblFocus">Current Focus</th>
+                                <td id="valFocus">Information Management &amp; Creative Design</td>
+                            </tr>
+                            <tr>
+                                <th id="lblEmail">Email</th>
+                                <td><a href="mailto:iyazisiti@gmail.com">iyazisiti@gmail.com</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="biodata-quick-links">
+                        <a href="education.html" class="welcome-btn-primary" id="btnEducation">My Education</a>
+                        <a href="experience.html" class="welcome-btn-secondary" id="btnExperience">My Experience</a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- HOBBY & TOP 3 FAVOURITE COLOUR SECTION -->
+        <section class="biodata-extra-grid pop-up-item pop-delay-3" aria-label="Hobby and Top 3 Favourite Colour">
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="hobbyTitle">Hobby</h3>
+                <ul class="hobby-bullet-list">
+                    <li id="hobby1">Playing Badminton</li>
+                    <li id="hobby2">Listening to Music</li>
+                    <li id="hobby3">Brisk Walk</li>
+                </ul>
+            </article>
+
+            <article class="hobby-colour-card">
+                <h3 class="extra-section-title" id="colourTitle">Top 3 Favourite Colour</h3>
+                <ol class="colour-ordered-list">
+                    <li id="colour1">Blue</li>
+                    <li id="colour2">Pink</li>
+                    <li id="colour3">Burgundy</li>
+                </ol>
+            </article>
+
+        </section>
+
+        <!-- FLOATING 3D STARS AROUND SPOTIFY & INTERESTS -->
+        <div class="biodata-mid-section">
+
+            <div class="photo-bg-stars" aria-hidden="true">
+                <div class="star-3d-wrap star-pos-1">
+                    <div class="star-3d star-gold star-lg">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-2">
+                    <div class="star-3d star-burgundy star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-7">
+                    <div class="star-3d star-olive star-md">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+                <div class="star-3d-wrap star-pos-8">
+                    <div class="star-3d star-gold star-sm">
+                        <span class="star-face star-front">&#10022;</span>
+                        <span class="star-face star-back">&#10022;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="biodata-lower-grid">
+
+                <!-- EMBEDDED SPOTIFY CARD (Firasat - Marcell) -->
+                <section class="spotify-stationery-card pop-up-item pop-delay-3" aria-label="Spotify Soundtrack">
+                    <p class="ambient-music-label" id="spotifyKicker">I Love Firasat By Marcell</p>
+                    <h3 class="biodata-sub-script" id="spotifyHeading">Current Mood &amp; Sound</h3>
+                    <p class="biodata-small-note" id="spotifyNote">
+                        Soft melodies that accompany quiet study hours, layout design, and slow afternoons.
+                    </p>
+
+                    <div class="spotify-embed-box">
+                        <iframe data-testid="embed-iframe"
+                                style="border-radius:12px"
+                                src="https://open.spotify.com/embed/track/3cHjFfvxo7ZIz9Px32V9aA?utm_source=generator&si=574430c693d8410d"
+                                width="100%"
+                                height="352"
+                                frameBorder="0"
+                                allowfullscreen=""
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                loading="lazy"
+                                title="Firasat by Marcell Spotify Player"></iframe>
+                    </div>
+                </section>
+
+                <!-- INTERESTS & PERSONAL VALUES CARD -->
+                <section class="values-stationery-card pop-up-item pop-delay-4" aria-label="Interests and Values">
+                    <div class="olive-inner-border">
+                        <p class="card-kicker" id="traitsKicker">LITTLE THINGS I ADMIRE</p>
+                        <h3 class="biodata-sub-script" id="traitsHeading" style="color: #fffdf9;">Aesthetic &amp; Traits</h3>
+
+                        <ul class="biodata-custom-list">
+                            <li id="trait1"><strong>Visual Harmony:</strong> Earthy tones, classic typography, and neat layouts</li>
+                            <li id="trait2"><strong>Mindful Details:</strong> Thoughtful organization and clean archiving</li>
+                            <li id="trait3"><strong>Creative Expression:</strong> Editorial spreads, graphics, and visual storytelling</li>
+                            <li id="trait4"><strong>Calm Pace:</strong> Steady growth and meaningful connections</li>
+                        </ul>
+
+                        <p class="biodata-closing-quote" id="closingQuote">"Simplicity and warmth always leave the deepest mark."</p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER & RESPONSIBILITY STATEMENT -->
+    <!-- SITE MAP BAR -->
+    <div class="site-map-strip" aria-label="Site Map">
+        <span class="site-map-prefix">SITE MAP:</span>
+        <a href="index.html" data-sitemap="home">HOME</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="biodata.html" data-sitemap="biodata">BIODATA</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="experience.html" data-sitemap="experience">EXPERIENCE</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="education.html" data-sitemap="education">EDUCATION</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="family.html" data-sitemap="family">FAMILY</a>
+        <span class="site-map-dot">&middot;</span>
+        <a href="gallery.html" data-sitemap="gallery">GALLERY</a>
+    </div>
+
+    <footer class="main-footer" id="footer-note">
+        <div class="footer-content">
+            <p class="footer-script">Siti Iyazi Binti Hamzah</p>
+            <p class="statement-box" id="responsibilityBox">
+                <strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of
+                <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM).
+                All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.
+            </p>
+            <p class="footer-dates" id="footerDates">
+                <strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp;
+                <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp;
+                <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)
+            </p>
+            <p class="back-to-top"><a href="#top" id="backToTopLink">&uarr; Back to Top</a></p>
+        </div>
+    </footer>
+
+    <!-- PAGE SCRIPTS -->
+    <script>
+        document.body.classList.remove('text-only-mode');
+
+        let currentLang = 'en';
+        let isMusicPlaying = false;
+
+        const i18nBiodata = {
+            en: {
+                locale: 'en-MY',
+                subtitle: 'DIGITAL PORTFOLIO • INFORMATION MANAGEMENT',
+                navHome: 'Home',
+                navBiodata: 'Biodata',
+                navExperience: 'Experience',
+                navEducation: 'Education',
+                navFamily: 'Family',
+                navGallery: 'Gallery',
+                navNote: 'Note',
+                marquee: 'I LOVE FIRASAT BY MARCELL',
+                portraitCap: 'Siti Iyazi • Personal Note',
+                bioEyebrow: 'Personal Profile & Identity',
+                aboutHeading: 'About Me',
+                bioLeadHtml: 'Hello, I am <strong>Siti Iyazi Binti Hamzah</strong>—someone who appreciates calm mornings, meaningful aesthetics, neat organization, and gentle storytelling through digital spaces.',
+                lblFullName: 'Full Name',
+                lblNickname: 'Nickname',
+                lblOrigin: 'Origin / Base',
+                valOrigin: 'Johor & Melaka, Malaysia',
+                lblFocus: 'Current Focus',
+                valFocus: 'Information Management & Creative Design',
+                lblEmail: 'Email',
+                btnEducation: 'My Education',
+                btnExperience: 'My Experience',
+                hobbyTitle: 'Hobby',
+                hobby1: 'Playing Badminton',
+                hobby2: 'Listening to Music',
+                hobby3: 'Brisk Walk',
+                colourTitle: 'Top 3 Favourite Colour',
+                colour1: 'Blue',
+                colour2: 'Pink',
+                colour3: 'Burgundy',
+                spotifyKicker: 'I Love Firasat By Marcell',
+                spotifyHeading: 'Current Mood & Sound',
+                spotifyNote: 'Soft melodies that accompany quiet study hours, layout design, and slow afternoons.',
+                traitsKicker: 'LITTLE THINGS I ADMIRE',
+                traitsHeading: 'Aesthetic & Traits',
+                trait1Html: '<strong>Visual Harmony:</strong> Earthy tones, classic typography, and neat layouts',
+                trait2Html: '<strong>Mindful Details:</strong> Thoughtful organization and clean archiving',
+                trait3Html: '<strong>Creative Expression:</strong> Editorial spreads, graphics, and visual storytelling',
+                trait4Html: '<strong>Calm Pace:</strong> Steady growth and meaningful connections',
+                closingQuote: '"Simplicity and warmth always leave the deepest mark."',
+                topPlayBtn: '♫ Play Music',
+                topPauseBtn: '⏸ Pause Music',
+                sitemapPrefix: 'SITE MAP:',
+                sitemap: {
+                    home: 'HOME',
+                    biodata: 'BIODATA',
+                    experience: 'EXPERIENCE',
+                    education: 'EDUCATION',
+                    family: 'FAMILY',
+                    gallery: 'GALLERY'
+                },
+                statementHtml: '<strong>Statement of Responsibility:</strong> This personal website is created solely for the individual project assessment of <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Faculty of Information Management, Universiti Teknologi MARA (UiTM). All layouts and contents are authored and maintained by Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Created:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Best Viewed:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Back to Top',
+                audioAlert: "Please ensure 'bgm.mp3' is placed inside the 'audio/' folder.",
+                textModeOff: '👁️ Text-Only Mode (Accessibility)',
+                textModeOn: '🎨 Restore Scrapbook Theme'
+            },
+            bm: {
+                locale: 'ms-MY',
+                subtitle: 'PORTFOLIO DIGITAL • PENGURUSAN MAKLUMAT',
+                navHome: 'Utama',
+                navBiodata: 'Biodata',
+                navExperience: 'Pengalaman',
+                navEducation: 'Pendidikan',
+                navFamily: 'Keluarga',
+                navGallery: 'Galeri',
+                navNote: 'Nota',
+                marquee: 'SAYA SUKA FIRASAT OLEH MARCELL',
+                portraitCap: 'Siti Iyazi • Catatan Peribadi',
+                bioEyebrow: 'Profil Peribadi & Identiti',
+                aboutHeading: 'Tentang Saya',
+                bioLeadHtml: 'Hai, saya <strong>Siti Iyazi Binti Hamzah</strong>—seseorang yang menghargai pagi yang tenang, estetika yang bermakna, susunan yang kemas, dan penceritaan lembut melalui ruang digital.',
+                lblFullName: 'Nama Penuh',
+                lblNickname: 'Nama Panggilan',
+                lblOrigin: 'Asal / Lokasi',
+                valOrigin: 'Johor & Melaka, Malaysia',
+                lblFocus: 'Fokus Semasa',
+                valFocus: 'Pengurusan Maklumat & Reka Bentuk Kreatif',
+                lblEmail: 'E-mel',
+                btnEducation: 'Pendidikan Saya',
+                btnExperience: 'Pengalaman Saya',
+                hobbyTitle: 'Hobi',
+                hobby1: 'Bermain Badminton',
+                hobby2: 'Mendengar Muzik',
+                hobby3: 'Berjalan Pantas (Brisk Walk)',
+                colourTitle: '3 Warna Kegemaran Teratas',
+                colour1: 'Biru',
+                colour2: 'Merah Jambu',
+                colour3: 'Burgundy',
+                spotifyKicker: 'Saya Suka Firasat Oleh Marcell',
+                spotifyHeading: 'Mood & Bunyi Semasa',
+                spotifyNote: 'Melodi lembut yang menemani waktu belajar yang tenang, reka letak, dan petang yang santai.',
+                traitsKicker: 'PERKARA KECIL YANG DIKAGUMI',
+                traitsHeading: 'Estetika & Sifat',
+                trait1Html: '<strong>Keselarasan Visual:</strong> Tona bumi, tipografi klasik, dan susun atur kemas',
+                trait2Html: '<strong>Butiran Teliti:</strong> Pengurusan tersusun dan pengarkiban bersih',
+                trait3Html: '<strong>Ekspresi Kreatif:</strong> Reka letak editorial, grafik, dan penceritaan visual',
+                trait4Html: '<strong>Rentak Tenang:</strong> Pertumbuhan berterusan dan hubungan bermakna',
+                closingQuote: '"Kesederhanaan dan kehangatan sentiasa meninggalkan kesan paling mendalam."',
+                topPlayBtn: '♫ Main Muzik',
+                topPauseBtn: '⏸ Jeda Muzik',
+                sitemapPrefix: 'PETA LAMAN:',
+                sitemap: {
+                    home: 'UTAMA',
+                    biodata: 'BIODATA',
+                    experience: 'PENGALAMAN',
+                    education: 'PENDIDIKAN',
+                    family: 'KELUARGA',
+                    gallery: 'GALERI'
+                },
+                statementHtml: '<strong>Pernyataan Tanggungjawab:</strong> Laman web peribadi ini dibina khusus untuk penilaian projek individu <em>IMD318 (Introduction to Web Content Management &amp; Design)</em>, Fakulti Pengurusan Maklumat, Universiti Teknologi MARA (UiTM). Semua reka letak dan kandungan dikarang serta diselenggara oleh Siti Iyazi Binti Hamzah.',
+                datesHtml: '<strong>Dicipta:</strong> 15 November 2026 &nbsp;|&nbsp; <strong>Terakhir Dikemas Kini:</strong> <span id="last-updated-date">30 November 2026</span> &nbsp;|&nbsp; <strong>Paparan Terbaik:</strong> Chrome / Edge (1920x1080)',
+                backToTop: '↑ Kembali Ke Atas',
+                audioAlert: "Sila pastikan fail 'bgm.mp3' diletakkan di dalam folder 'audio/'.",
+                textModeOff: '👁️ Mod Teks Sahaja (Kebolehcapaian)',
+                textModeOn: '🎨 Kembali Ke Tema Skrapbuk'
+            }
+        };
+
+        function updateClock() {
+            const now = new Date();
+            const locale = i18nBiodata[currentLang].locale;
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('live-clock').textContent = now.toLocaleDateString(locale, options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function applyLanguageUI() {
+            const d = i18nBiodata[currentLang];
+            document.documentElement.lang = currentLang === 'bm' ? 'ms' : 'en';
+
+            document.getElementById('langEnBtn').classList.toggle('active', currentLang === 'en');
+            document.getElementById('langBmBtn').classList.toggle('active', currentLang === 'bm');
+
+            document.getElementById('siteSubtitleText').textContent = d.subtitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (d[key]) el.textContent = d[key];
+            });
+
+            document.getElementById('marqueeText').textContent = d.marquee;
+            document.getElementById('portraitCaption').textContent = d.portraitCap;
+            document.getElementById('bioEyebrow').textContent = d.bioEyebrow;
+            document.getElementById('aboutHeading').textContent = d.aboutHeading;
+            document.getElementById('bioLead').innerHTML = d.bioLeadHtml;
+
+            document.getElementById('lblFullName').textContent = d.lblFullName;
+            document.getElementById('lblNickname').textContent = d.lblNickname;
+            document.getElementById('lblOrigin').textContent = d.lblOrigin;
+            document.getElementById('valOrigin').textContent = d.valOrigin;
+            document.getElementById('lblFocus').textContent = d.lblFocus;
+            document.getElementById('valFocus').textContent = d.valFocus;
+            document.getElementById('lblEmail').textContent = d.lblEmail;
+
+            document.getElementById('btnEducation').textContent = d.btnEducation;
+            document.getElementById('btnExperience').textContent = d.btnExperience;
+
+            document.getElementById('hobbyTitle').textContent = d.hobbyTitle;
+            document.getElementById('hobby1').textContent = d.hobby1;
+            document.getElementById('hobby2').textContent = d.hobby2;
+            document.getElementById('hobby3').textContent = d.hobby3;
+
+            document.getElementById('colourTitle').textContent = d.colourTitle;
+            document.getElementById('colour1').textContent = d.colour1;
+            document.getElementById('colour2').textContent = d.colour2;
+            document.getElementById('colour3').textContent = d.colour3;
+
+            document.getElementById('spotifyKicker').textContent = d.spotifyKicker;
+            document.getElementById('spotifyHeading').textContent = d.spotifyHeading;
+            document.getElementById('spotifyNote').textContent = d.spotifyNote;
+
+            document.getElementById('traitsKicker').textContent = d.traitsKicker;
+            document.getElementById('traitsHeading').textContent = d.traitsHeading;
+            document.getElementById('trait1').innerHTML = d.trait1Html;
+            document.getElementById('trait2').innerHTML = d.trait2Html;
+            document.getElementById('trait3').innerHTML = d.trait3Html;
+            document.getElementById('trait4').innerHTML = d.trait4Html;
+            document.getElementById('closingQuote').textContent = d.closingQuote;
+
+            document.querySelector('.site-map-prefix').textContent = d.sitemapPrefix;
+            document.querySelectorAll('[data-sitemap]').forEach(link => {
+                const k = link.getAttribute('data-sitemap');
+                if (d.sitemap[k]) link.textContent = d.sitemap[k];
+            });
+
+            document.getElementById('responsibilityBox').innerHTML = d.statementHtml;
+            document.getElementById('footerDates').innerHTML = d.datesHtml;
+            document.getElementById('backToTopLink').textContent = d.backToTop;
+
+            const textModeBtn = document.getElementById('textModeBtn');
+            textModeBtn.textContent = document.body.classList.contains('text-only-mode') ? d.textModeOn : d.textModeOff;
+
+            syncMusicUI(isMusicPlaying);
+            updateClock();
+        }
+
+        function setLanguage(lang) {
+            if (!i18nBiodata[lang]) return;
+            currentLang = lang;
+            applyLanguageUI();
+        }
+
+        function syncMusicUI(isPlaying) {
+            isMusicPlaying = isPlaying;
+            const d = i18nBiodata[currentLang];
+            const topBtn = document.getElementById('topAudioBtn');
+            if (isPlaying) {
+                topBtn.textContent = d.topPauseBtn;
+            } else {
+                topBtn.textContent = d.topPlayBtn;
+            }
+        }
+
+        function toggleAmbientMusic() {
+            const audio = document.getElementById('bgMusic');
+            const d = i18nBiodata[currentLang];
+            if (audio.paused) {
+                audio.play().then(() => {
+                    syncMusicUI(true);
+                }).catch(() => {
+                    syncMusicUI(false);
+                    alert(d.audioAlert);
+                });
+            } else {
+                audio.pause();
+                syncMusicUI(false);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audio = document.getElementById('bgMusic');
+            if (audio) {
+                audio.addEventListener('play', () => syncMusicUI(true));
+                audio.addEventListener('pause', () => syncMusicUI(false));
+            }
+        });
+
+        function toggleTextOnly() {
+            document.body.classList.toggle('text-only-mode');
+            const btn = document.getElementById('textModeBtn');
+            const d = i18nBiodata[currentLang];
+            if (document.body.classList.contains('text-only-mode')) {
+                btn.textContent = d.textModeOn;
+            } else {
+                btn.textContent = d.textModeOff;
+            }
+        }
+    </script>
+
+</body>
+</html>
